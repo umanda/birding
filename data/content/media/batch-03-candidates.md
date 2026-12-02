@@ -1,6 +1,6 @@
 # Batch 3 photo candidates (M8, spec 006)
 
-Status: **proposed; research complete for all 27 species**. No images were downloaded into the repo, no `.webp` files were created and `licences.csv` was not edited. The owner reviews every candidate before any row is added.
+Status: **approved by the owner on 2026-12-02**. No images were downloaded into the repo, no `.webp` files were created and `licences.csv` was not edited. The owner reviews every candidate before any row is added.
 
 Species: the 27 batch-3 species (plates 12 to 15), taken from `traits-plan.csv` (batch 3) and the plumage lists in the batch-3 traits summary (`traits-batch-3-review.md`, branch `m8-b3`). None is on `sensitive-species.csv`, but the traits summary proposes eight sensitive candidates. Seven are in this batch and are treated as sensitive here (locality at zone level only for Sri Lankan photos): **Great Crested Tern, Roseate Tern, Saunders's Tern, Bridled Tern, Sooty Tern** (colony breeders), **Indian Courser** (NT, local ground-nester) and **Small Pratincole** (colonial sandbar nester). No proposed photo shows a nest, egg or chick.
 
