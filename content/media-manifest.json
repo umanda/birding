@@ -1306,34 +1306,6 @@
       }
     },
     {
-      "image_id": "numenius-arquata-adult-1",
-      "species_id": "slb-numenius-arquata",
-      "plumage_key": "adult",
-      "view": "perched",
-      "primary": true,
-      "thumb": {
-        "path": "media/slb-numenius-arquata/numenius-arquata-adult-1.913f41a0.thumb.webp",
-        "bytes": 6064,
-        "sha256": "913f41a09db6890c8cafb09662e07e549855a6d1dc75cb8f914c279cd0bf745e"
-      },
-      "full": {
-        "path": "media/slb-numenius-arquata/numenius-arquata-adult-1.fdabd5a3.full.webp",
-        "bytes": 96370,
-        "sha256": "fdabd5a37bf2ecfec5ae9fb30a31b551e8e4d074a199301ad3ecb9c43cf062a9"
-      },
-      "master_sha256": "fd218bbdf2b9feb02fdc002304fb25913ab7d1bbd7dd4dd1efd9153a30422fb0",
-      "width": 878,
-      "height": 1080,
-      "credit": {
-        "author": "Anirnoy",
-        "licence": "CC-BY-SA-4.0",
-        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
-        "source_url": "https://commons.wikimedia.org/wiki/File:Eurasian_Curlew_(Numenius_arquata_orientalis),_Sajnekhali,_West_Bengal.jpg",
-        "attribution": "Photo: Anirnoy, CC BY-SA 4.0, via Wikimedia Commons",
-        "replace_before_launch": false
-      }
-    },
-    {
       "image_id": "numenius-phaeopus-adult-1",
       "species_id": "slb-numenius-phaeopus",
       "plumage_key": "adult",
