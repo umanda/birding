@@ -970,6 +970,50 @@
         "dry_lowland": "common"
       }
     },
+    "slb-batrachostomus-moniliger": {
+      "species_id": "slb-batrachostomus-moniliger",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "L"
+      ],
+      "colours": [
+        [
+          "grey",
+          "brown"
+        ],
+        [
+          "rufous",
+          "brown"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "wet_midhill": "uncommon"
+      }
+    },
     "slb-botaurus-cinnamomeus": {
       "species_id": "slb-botaurus-cinnamomeus",
       "zones": [
@@ -1466,6 +1510,160 @@
       "commonness": {
         "arid_coast_north": "common",
         "dry_lowland": "uncommon"
+      }
+    },
+    "slb-caprimulgus-asiaticus": {
+      "species_id": "slb-caprimulgus-asiaticus",
+      "zones": [
+        "dry_lowland",
+        "arid_coast_north",
+        "intermediate"
+      ],
+      "habitats": [
+        "open_country"
+      ],
+      "size": [
+        "M",
+        "L"
+      ],
+      "colours": [
+        [
+          "brown",
+          "grey",
+          "white"
+        ],
+        [
+          "brown",
+          "grey",
+          "black"
+        ]
+      ],
+      "behaviours": [
+        "ground",
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "common",
+        "arid_coast_north": "uncommon",
+        "intermediate": "uncommon"
+      }
+    },
+    "slb-caprimulgus-atripennis": {
+      "species_id": "slb-caprimulgus-atripennis",
+      "zones": [
+        "dry_lowland",
+        "intermediate",
+        "wet_lowland"
+      ],
+      "habitats": [
+        "open_country",
+        "forest"
+      ],
+      "size": [
+        "L"
+      ],
+      "colours": [
+        [
+          "brown",
+          "rufous",
+          "white"
+        ],
+        [
+          "brown",
+          "rufous",
+          "grey"
+        ]
+      ],
+      "behaviours": [
+        "ground",
+        "perched_open",
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "common",
+        "intermediate": "common",
+        "wet_lowland": "uncommon"
+      }
+    },
+    "slb-caprimulgus-indicus": {
+      "species_id": "slb-caprimulgus-indicus",
+      "zones": [
+        "wet_midhill",
+        "montane",
+        "wet_lowland",
+        "intermediate"
+      ],
+      "habitats": [
+        "forest",
+        "open_country"
+      ],
+      "size": [
+        "L",
+        "XL"
+      ],
+      "colours": [
+        [
+          "grey",
+          "brown",
+          "white"
+        ],
+        [
+          "grey",
+          "brown",
+          "black"
+        ]
+      ],
+      "behaviours": [
+        "ground",
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_midhill": "uncommon",
+        "montane": "uncommon",
+        "wet_lowland": "scarce",
+        "intermediate": "scarce"
       }
     },
     "slb-cecropis-hyperythra": {
@@ -1983,6 +2181,111 @@
         "dry_lowland": "common",
         "arid_coast_north": "common",
         "intermediate": "uncommon"
+      }
+    },
+    "slb-circus-aeruginosus": {
+      "species_id": "slb-circus-aeruginosus",
+      "zones": [
+        "arid_coast_north",
+        "dry_lowland",
+        "intermediate"
+      ],
+      "habitats": [
+        "freshwater",
+        "open_country"
+      ],
+      "size": [
+        "XXL"
+      ],
+      "colours": [
+        [
+          "grey",
+          "black",
+          "brown"
+        ],
+        [
+          "brown",
+          "white"
+        ],
+        [
+          "brown",
+          "rufous"
+        ]
+      ],
+      "behaviours": [
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "arid_coast_north": "uncommon",
+        "dry_lowland": "uncommon",
+        "intermediate": "scarce"
+      }
+    },
+    "slb-circus-pygargus": {
+      "species_id": "slb-circus-pygargus",
+      "zones": [
+        "arid_coast_north",
+        "dry_lowland",
+        "intermediate"
+      ],
+      "habitats": [
+        "open_country",
+        "freshwater"
+      ],
+      "size": [
+        "XL",
+        "XXL"
+      ],
+      "colours": [
+        [
+          "grey",
+          "black",
+          "white"
+        ],
+        [
+          "brown",
+          "white"
+        ],
+        [
+          "brown",
+          "rufous"
+        ]
+      ],
+      "behaviours": [
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "absent",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "arid_coast_north": "uncommon",
+        "dry_lowland": "scarce",
+        "intermediate": "scarce"
       }
     },
     "slb-clamator-coromandus": {
@@ -2695,6 +2998,57 @@
         "wet_lowland": "scarce"
       }
     },
+    "slb-elanus-caeruleus": {
+      "species_id": "slb-elanus-caeruleus",
+      "zones": [
+        "dry_lowland",
+        "intermediate",
+        "arid_coast_north",
+        "wet_lowland"
+      ],
+      "habitats": [
+        "open_country"
+      ],
+      "size": [
+        "XL"
+      ],
+      "colours": [
+        [
+          "grey",
+          "white",
+          "black"
+        ],
+        [
+          "brown",
+          "grey",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "perched_open",
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "common",
+        "intermediate": "common",
+        "arid_coast_north": "uncommon",
+        "wet_lowland": "uncommon"
+      }
+    },
     "slb-ephippiorhynchus-asiaticus": {
       "species_id": "slb-ephippiorhynchus-asiaticus",
       "zones": [
@@ -2836,6 +3190,117 @@
         "intermediate": "common",
         "dry_lowland": "common",
         "arid_coast_north": "uncommon"
+      }
+    },
+    "slb-falco-peregrinus": {
+      "species_id": "slb-falco-peregrinus",
+      "zones": [
+        "montane",
+        "wet_midhill",
+        "arid_coast_north",
+        "dry_lowland"
+      ],
+      "habitats": [
+        "open_country",
+        "coast",
+        "town_garden"
+      ],
+      "size": [
+        "XL",
+        "XXL"
+      ],
+      "colours": [
+        [
+          "grey",
+          "black",
+          "rufous"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "aerial",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "montane": "uncommon",
+        "wet_midhill": "uncommon",
+        "arid_coast_north": "uncommon",
+        "dry_lowland": "scarce"
+      }
+    },
+    "slb-falco-tinnunculus": {
+      "species_id": "slb-falco-tinnunculus",
+      "zones": [
+        "dry_lowland",
+        "arid_coast_north",
+        "intermediate",
+        "montane"
+      ],
+      "habitats": [
+        "open_country",
+        "coast",
+        "town_garden"
+      ],
+      "size": [
+        "XL"
+      ],
+      "colours": [
+        [
+          "grey",
+          "rufous",
+          "black"
+        ],
+        [
+          "rufous",
+          "brown",
+          "white"
+        ],
+        [
+          "rufous",
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "aerial",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "uncommon",
+        "arid_coast_north": "uncommon",
+        "intermediate": "scarce",
+        "montane": "uncommon"
       }
     },
     "slb-francolinus-pictus": {
@@ -3318,6 +3783,94 @@
         "dry_lowland": "uncommon",
         "arid_coast_north": "uncommon",
         "intermediate": "scarce"
+      }
+    },
+    "slb-glaucidium-castanotum": {
+      "species_id": "slb-glaucidium-castanotum",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill",
+        "montane"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "M"
+      ],
+      "colours": [
+        [
+          "rufous",
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "wet_midhill": "uncommon",
+        "montane": "scarce"
+      }
+    },
+    "slb-glaucidium-radiatum": {
+      "species_id": "slb-glaucidium-radiatum",
+      "zones": [
+        "dry_lowland",
+        "intermediate",
+        "arid_coast_north"
+      ],
+      "habitats": [
+        "forest",
+        "open_country"
+      ],
+      "size": [
+        "M"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "common",
+        "intermediate": "common",
+        "arid_coast_north": "uncommon"
       }
     },
     "slb-haematopus-ostralegus": {
@@ -3878,6 +4431,244 @@
         "wet_lowland": "scarce"
       }
     },
+    "slb-icthyophaga-ichthyaetus": {
+      "species_id": "slb-icthyophaga-ichthyaetus",
+      "zones": [
+        "dry_lowland",
+        "intermediate"
+      ],
+      "habitats": [
+        "freshwater",
+        "forest"
+      ],
+      "size": [
+        "XXL",
+        "XXXL"
+      ],
+      "colours": [
+        [
+          "grey",
+          "brown",
+          "white"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "perched_open",
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "uncommon",
+        "intermediate": "scarce"
+      }
+    },
+    "slb-icthyophaga-leucogaster": {
+      "species_id": "slb-icthyophaga-leucogaster",
+      "zones": [
+        "arid_coast_north",
+        "dry_lowland",
+        "wet_lowland",
+        "intermediate"
+      ],
+      "habitats": [
+        "coast",
+        "freshwater"
+      ],
+      "size": [
+        "XXL",
+        "XXXL"
+      ],
+      "colours": [
+        [
+          "white",
+          "grey",
+          "black"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "perched_open",
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "arid_coast_north": "common",
+        "dry_lowland": "common",
+        "wet_lowland": "uncommon",
+        "intermediate": "uncommon"
+      }
+    },
+    "slb-ictinaetus-malaiensis": {
+      "species_id": "slb-ictinaetus-malaiensis",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill",
+        "montane"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "XXL",
+        "XXXL"
+      ],
+      "colours": [
+        [
+          "black",
+          "brown"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "wet_midhill": "uncommon",
+        "montane": "uncommon"
+      }
+    },
+    "slb-ketupa-nipalensis": {
+      "species_id": "slb-ketupa-nipalensis",
+      "zones": [
+        "dry_lowland",
+        "wet_lowland",
+        "wet_midhill",
+        "intermediate"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "XXL"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "scarce",
+        "wet_lowland": "scarce",
+        "wet_midhill": "scarce",
+        "intermediate": "scarce"
+      }
+    },
+    "slb-ketupa-zeylonensis": {
+      "species_id": "slb-ketupa-zeylonensis",
+      "zones": [
+        "dry_lowland",
+        "wet_lowland",
+        "intermediate",
+        "wet_midhill"
+      ],
+      "habitats": [
+        "freshwater",
+        "forest"
+      ],
+      "size": [
+        "XXL"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white",
+          "yellow"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "common",
+        "wet_lowland": "uncommon",
+        "intermediate": "uncommon",
+        "wet_midhill": "uncommon"
+      }
+    },
     "slb-larus-fuscus": {
       "species_id": "slb-larus-fuscus",
       "zones": [
@@ -4113,6 +4904,106 @@
         "dry_lowland": "uncommon"
       }
     },
+    "slb-lophospiza-trivirgata": {
+      "species_id": "slb-lophospiza-trivirgata",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill",
+        "montane",
+        "intermediate",
+        "dry_lowland"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "XL",
+        "XXL"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush",
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "wet_midhill": "uncommon",
+        "montane": "uncommon",
+        "intermediate": "uncommon",
+        "dry_lowland": "scarce"
+      }
+    },
+    "slb-lophotriorchis-kienerii": {
+      "species_id": "slb-lophotriorchis-kienerii",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill",
+        "montane"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "XXL"
+      ],
+      "colours": [
+        [
+          "rufous",
+          "brown",
+          "white"
+        ],
+        [
+          "white",
+          "brown"
+        ]
+      ],
+      "behaviours": [
+        "aerial",
+        "tree_bush"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "wet_midhill": "uncommon",
+        "montane": "scarce"
+      }
+    },
     "slb-mareca-penelope": {
       "species_id": "slb-mareca-penelope",
       "zones": [
@@ -4219,6 +5110,57 @@
         "arid_coast_north": "common"
       }
     },
+    "slb-milvus-migrans": {
+      "species_id": "slb-milvus-migrans",
+      "zones": [
+        "wet_lowland",
+        "intermediate",
+        "dry_lowland",
+        "arid_coast_north"
+      ],
+      "habitats": [
+        "town_garden",
+        "open_country",
+        "coast",
+        "freshwater"
+      ],
+      "size": [
+        "XXL"
+      ],
+      "colours": [
+        [
+          "brown"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "aerial",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "intermediate": "uncommon",
+        "dry_lowland": "uncommon",
+        "arid_coast_north": "uncommon"
+      }
+    },
     "slb-mycteria-leucocephala": {
       "species_id": "slb-mycteria-leucocephala",
       "zones": [
@@ -4313,6 +5255,153 @@
         "arid_coast_north": "uncommon",
         "dry_lowland": "uncommon",
         "intermediate": "uncommon",
+        "wet_lowland": "scarce"
+      }
+    },
+    "slb-ninox-scutulata": {
+      "species_id": "slb-ninox-scutulata",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill",
+        "intermediate",
+        "dry_lowland",
+        "montane"
+      ],
+      "habitats": [
+        "forest",
+        "town_garden"
+      ],
+      "size": [
+        "XL"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white",
+          "yellow"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "common",
+        "wet_midhill": "common",
+        "intermediate": "common",
+        "dry_lowland": "common",
+        "montane": "uncommon"
+      }
+    },
+    "slb-nisaetus-cirrhatus": {
+      "species_id": "slb-nisaetus-cirrhatus",
+      "zones": [
+        "dry_lowland",
+        "wet_lowland",
+        "wet_midhill",
+        "intermediate"
+      ],
+      "habitats": [
+        "forest",
+        "open_country"
+      ],
+      "size": [
+        "XXL",
+        "XXXL"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white"
+        ],
+        [
+          "white",
+          "brown"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush",
+        "aerial",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "common",
+        "wet_lowland": "uncommon",
+        "wet_midhill": "uncommon",
+        "intermediate": "common"
+      }
+    },
+    "slb-nisaetus-kelaarti": {
+      "species_id": "slb-nisaetus-kelaarti",
+      "zones": [
+        "wet_midhill",
+        "montane",
+        "wet_lowland"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "XXXL"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white"
+        ],
+        [
+          "white",
+          "brown"
+        ]
+      ],
+      "behaviours": [
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_midhill": "scarce",
+        "montane": "scarce",
         "wet_lowland": "scarce"
       }
     },
@@ -4672,6 +5761,189 @@
       "commonness": {
         "arid_coast_north": "common",
         "dry_lowland": "uncommon"
+      }
+    },
+    "slb-otus-bakkamoena": {
+      "species_id": "slb-otus-bakkamoena",
+      "zones": [
+        "wet_lowland",
+        "intermediate",
+        "dry_lowland",
+        "wet_midhill"
+      ],
+      "habitats": [
+        "town_garden",
+        "forest"
+      ],
+      "size": [
+        "L"
+      ],
+      "colours": [
+        [
+          "brown",
+          "grey"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "common",
+        "intermediate": "common",
+        "dry_lowland": "common",
+        "wet_midhill": "uncommon"
+      }
+    },
+    "slb-otus-sunia": {
+      "species_id": "slb-otus-sunia",
+      "zones": [
+        "dry_lowland",
+        "wet_lowland",
+        "intermediate"
+      ],
+      "habitats": [
+        "forest",
+        "town_garden"
+      ],
+      "size": [
+        "M"
+      ],
+      "colours": [
+        [
+          "rufous"
+        ],
+        [
+          "grey",
+          "brown"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "dry_lowland": "uncommon",
+        "wet_lowland": "scarce",
+        "intermediate": "uncommon"
+      }
+    },
+    "slb-otus-thilohoffmanni": {
+      "species_id": "slb-otus-thilohoffmanni",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "S",
+        "M"
+      ],
+      "colours": [
+        [
+          "rufous",
+          "black"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "scarce",
+        "wet_midhill": "scarce"
+      }
+    },
+    "slb-pandion-haliaetus": {
+      "species_id": "slb-pandion-haliaetus",
+      "zones": [
+        "wet_lowland",
+        "arid_coast_north",
+        "dry_lowland",
+        "intermediate"
+      ],
+      "habitats": [
+        "coast",
+        "freshwater"
+      ],
+      "size": [
+        "XXL"
+      ],
+      "colours": [
+        [
+          "white",
+          "brown",
+          "black"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "aerial",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "absent",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "arid_coast_north": "uncommon",
+        "dry_lowland": "uncommon",
+        "intermediate": "scarce"
       }
     },
     "slb-passer-domesticus": {
@@ -5738,6 +7010,60 @@
         "arid_coast_north": "common"
       }
     },
+    "slb-spilornis-cheela": {
+      "species_id": "slb-spilornis-cheela",
+      "zones": [
+        "wet_lowland",
+        "intermediate",
+        "wet_midhill",
+        "dry_lowland",
+        "montane"
+      ],
+      "habitats": [
+        "forest",
+        "open_country"
+      ],
+      "size": [
+        "XXL",
+        "XXXL"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white",
+          "yellow"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "aerial",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "common",
+        "intermediate": "common",
+        "wet_midhill": "common",
+        "dry_lowland": "common",
+        "montane": "uncommon"
+      }
+    },
     "slb-sterna-dougallii": {
       "species_id": "slb-sterna-dougallii",
       "zones": [
@@ -5920,6 +7246,48 @@
         "arid_coast_north": "common",
         "dry_lowland": "uncommon",
         "intermediate": "scarce"
+      }
+    },
+    "slb-strix-leptogrammica": {
+      "species_id": "slb-strix-leptogrammica",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill",
+        "montane"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "XXL"
+      ],
+      "colours": [
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "wet_midhill": "uncommon",
+        "montane": "uncommon"
       }
     },
     "slb-surniculus-dicruroides": {
@@ -6198,6 +7566,61 @@
         "wet_midhill": "common",
         "intermediate": "common",
         "dry_lowland": "common"
+      }
+    },
+    "slb-tachyspiza-virgata": {
+      "species_id": "slb-tachyspiza-virgata",
+      "zones": [
+        "wet_lowland",
+        "wet_midhill",
+        "montane",
+        "intermediate"
+      ],
+      "habitats": [
+        "forest"
+      ],
+      "size": [
+        "L",
+        "XL"
+      ],
+      "colours": [
+        [
+          "grey",
+          "white",
+          "rufous"
+        ],
+        [
+          "brown",
+          "white"
+        ],
+        [
+          "brown",
+          "white"
+        ]
+      ],
+      "behaviours": [
+        "tree_bush",
+        "aerial"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "wet_midhill": "uncommon",
+        "montane": "uncommon",
+        "intermediate": "scarce"
       }
     },
     "slb-terpsiphone-paradisi": {
@@ -6853,6 +8276,53 @@
         "wet_lowland": "uncommon",
         "wet_midhill": "uncommon",
         "montane": "scarce"
+      }
+    },
+    "slb-tyto-javanica": {
+      "species_id": "slb-tyto-javanica",
+      "zones": [
+        "wet_lowland",
+        "intermediate",
+        "dry_lowland",
+        "arid_coast_north"
+      ],
+      "habitats": [
+        "open_country",
+        "town_garden"
+      ],
+      "size": [
+        "XL"
+      ],
+      "colours": [
+        [
+          "white",
+          "brown",
+          "grey"
+        ]
+      ],
+      "behaviours": [
+        "aerial",
+        "perched_open"
+      ],
+      "months": [
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present",
+        "present"
+      ],
+      "commonness": {
+        "wet_lowland": "uncommon",
+        "intermediate": "uncommon",
+        "dry_lowland": "uncommon",
+        "arid_coast_north": "uncommon"
       }
     },
     "slb-urocissa-ornata": {
