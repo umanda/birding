@@ -1,6 +1,6 @@
 # Batch 4 photo candidates (M8, spec 006)
 
-Status: **draft for owner review**. No images were downloaded into the repo, no `.webp` files were created and `licences.csv` was not edited. The owner reviews every candidate before any row is added.
+Status: **approved by the owner on 2026-12-02**. No images were downloaded into the repo, no `.webp` files were created and `licences.csv` was not edited. The owner reviews every candidate before any row is added.
 
 Species: the 23 batch-4 species (plates 16 to 19), taken from `traits-plan.csv` (batch 4) and the plumage lists in `traits-batch-4-review.md` (section 2), with colour keys from `traits.csv`. Two are on `sensitive-species.csv` (**Black-necked Stork, Lesser Adjutant**). The traits summary proposes five more to add (**Spot-billed Pelican, Painted Stork, Eurasian Spoonbill, Oriental Darter, Asian Woolly-necked Stork**) and two to consider (**Black-crowned Night-heron, Black-headed Ibis**). All nine are treated as sensitive here: Sri Lankan photos are credited at zone level only. For the other species I followed the summary's general rule: no credit names a heronry, roost or nesting colony. No proposed photo shows a nest, egg or chick.
 
