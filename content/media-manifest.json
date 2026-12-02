@@ -190,6 +190,86 @@
       }
     },
     {
+      "image_id": "anas-acuta-female-1",
+      "species_id": "slb-anas-acuta",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-anas-acuta/anas-acuta-female-1.6bbe4802.full.webp",
+        "bytes": 54728,
+        "sha256": "6bbe4802fe071352a870e2be46ac92db41df3df55513f612fd08d19704324b7d"
+      },
+      "master_sha256": "46797653ce1b4498bcef53570f467ea7a3e767a80c374f0d3bc009ca8f3ef583",
+      "width": 1080,
+      "height": 720,
+      "credit": {
+        "author": "Judy Gallagher",
+        "licence": "CC-BY-2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Northern_Pintail_(female)_-_Anas_acuta,_Reifel_Migratory_Bird_Sanctuary,_Ladner,_British_Columbia.jpg",
+        "attribution": "Photo: Judy Gallagher, CC BY 2.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "anas-acuta-male-1",
+      "species_id": "slb-anas-acuta",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-anas-acuta/anas-acuta-male-1.67a4e1a5.thumb.webp",
+        "bytes": 3972,
+        "sha256": "67a4e1a51ce2436cad7f0af0a85490ecd72b380739fb10d44f62ff6b1b38441f"
+      },
+      "full": {
+        "path": "media/slb-anas-acuta/anas-acuta-male-1.689228cb.full.webp",
+        "bytes": 68820,
+        "sha256": "689228cb4d4d29b9fe497e5741496dd56f557675312c679ba7b26bf07d02ff59"
+      },
+      "master_sha256": "f3577eb567ecc4d02ce367e2c02cac1c12bbc804210e2a7d0666ad77c79e0ea8",
+      "width": 1080,
+      "height": 675,
+      "credit": {
+        "author": "Frank Schulenburg",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Male_northern_pintail_at_Llano_Seco.jpg",
+        "attribution": "Photo: Frank Schulenburg, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "anas-poecilorhyncha-adult-1",
+      "species_id": "slb-anas-poecilorhyncha",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-anas-poecilorhyncha/anas-poecilorhyncha-adult-1.904b5927.thumb.webp",
+        "bytes": 8718,
+        "sha256": "904b59279128dc6a66e1a23f994d8c2fb07d0e6ef30f72d1953f2d13d0e233f6"
+      },
+      "full": {
+        "path": "media/slb-anas-poecilorhyncha/anas-poecilorhyncha-adult-1.ed92ffdc.full.webp",
+        "bytes": 117762,
+        "sha256": "ed92ffdc60c69bbd6d11d59e6d08fcce2f1e11470f4cfd550d099ad36ea8d9e3"
+      },
+      "master_sha256": "0a5518c89620f565f5156c9c57e080fcf25b4e8940b075d7fbdaa9eca5ba9fb8",
+      "width": 1080,
+      "height": 810,
+      "credit": {
+        "author": "Timothy A. Gonsalves",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Pair_Indian_Spot-billed_Duck_Karanji_Mysore_Dec23_A7C_08342.jpg",
+        "attribution": "Photo: Timothy A. Gonsalves, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
       "image_id": "apus-affinis-adult-1",
       "species_id": "slb-apus-affinis",
       "plumage_key": "adult",
@@ -298,6 +378,86 @@
       }
     },
     {
+      "image_id": "cacomantis-passerinus-male-1",
+      "species_id": "slb-cacomantis-passerinus",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-cacomantis-passerinus/cacomantis-passerinus-male-1.27942afb.thumb.webp",
+        "bytes": 8410,
+        "sha256": "27942afbb5f76041667de77aba4709a984a849fce43737c146a009c921051b6c"
+      },
+      "full": {
+        "path": "media/slb-cacomantis-passerinus/cacomantis-passerinus-male-1.f2096e04.full.webp",
+        "bytes": 58668,
+        "sha256": "f2096e04d6b66cf427d1ef3bad0fdfaae43a6b03a1395f9f2147765b6e82b1e3"
+      },
+      "master_sha256": "daa2b42bbbeac0d0a93dbb8166b2f50703fd20536b5b3143b87ed64a86528c14",
+      "width": 810,
+      "height": 1080,
+      "credit": {
+        "author": "William Stephens",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/62234728",
+        "attribution": "Photo: William Stephens, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "cacomantis-passerinus-morph-hepatic-1",
+      "species_id": "slb-cacomantis-passerinus",
+      "plumage_key": "morph_hepatic",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-cacomantis-passerinus/cacomantis-passerinus-morph-hepatic-1.8ae4b71d.full.webp",
+        "bytes": 66970,
+        "sha256": "8ae4b71d3b24169ace6ff3709840f7a4965c8d37e100ab73f576583618fc9558"
+      },
+      "master_sha256": "a03fee9483f464577df8b61b01be821f5b912fff7d7accdf9755271e8b2218b3",
+      "width": 720,
+      "height": 1080,
+      "credit": {
+        "author": "Mildeep",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Gray-bellied_Cuckoo_Cropped.jpg",
+        "attribution": "Photo: Mildeep, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "cacomantis-sonneratii-adult-1",
+      "species_id": "slb-cacomantis-sonneratii",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-cacomantis-sonneratii/cacomantis-sonneratii-adult-1.018fdf01.thumb.webp",
+        "bytes": 6744,
+        "sha256": "018fdf01447c1c108f18228d7b023fa34558eb692bf1fdb75cb536021054558f"
+      },
+      "full": {
+        "path": "media/slb-cacomantis-sonneratii/cacomantis-sonneratii-adult-1.b04ad332.full.webp",
+        "bytes": 71010,
+        "sha256": "b04ad3321d784718024291f95a322e7b7378559aa0e8a39f985e1c633dd802b9"
+      },
+      "master_sha256": "f7122f2652c36860f57a0815a23fa143a2475e20baf1554cf3a740e4fa0f03ee",
+      "width": 694,
+      "height": 1080,
+      "credit": {
+        "author": "Judy Gallagher",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/707171165",
+        "attribution": "Photo: Judy Gallagher, CC BY-SA 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
       "image_id": "cecropis-hyperythra-adult-1",
       "species_id": "slb-cecropis-hyperythra",
       "plumage_key": "adult",
@@ -322,6 +482,114 @@
         "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Cecropis_hyperythra,_Polonnaruwa,_Sri_Lanka_1.jpg",
         "attribution": "Photo: mayela_y_ramon, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "centropus-chlororhynchos-adult-1",
+      "species_id": "slb-centropus-chlororhynchos",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-centropus-chlororhynchos/centropus-chlororhynchos-adult-1.bbae8faa.thumb.webp",
+        "bytes": 6836,
+        "sha256": "bbae8faabdaba409f975bb367f94bd38a3e8ae3b4467541532721c0a24b8dce7"
+      },
+      "full": {
+        "path": "media/slb-centropus-chlororhynchos/centropus-chlororhynchos-adult-1.bfc417d3.full.webp",
+        "bytes": 68258,
+        "sha256": "bfc417d3b97afbe967daaed035247f6db60e949ef921b1b6f8e4826949999969"
+      },
+      "master_sha256": "2135c3dfc6b41011397461dca863fd58d47d7d07b6e1f53b82eb8d8a02ad6568",
+      "width": 1080,
+      "height": 824,
+      "credit": {
+        "author": "desertnaturalist",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Green-billed_Coucal_(Centropus_chlororhynchos).jpg",
+        "attribution": "Photo: desertnaturalist, CC BY 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "centropus-sinensis-adult-1",
+      "species_id": "slb-centropus-sinensis",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-centropus-sinensis/centropus-sinensis-adult-1.cf35d2aa.thumb.webp",
+        "bytes": 8538,
+        "sha256": "cf35d2aa77d36e6661c3a7d24f01cd6656ee25363b3dc7c323a302bfc141e969"
+      },
+      "full": {
+        "path": "media/slb-centropus-sinensis/centropus-sinensis-adult-1.38b2af25.full.webp",
+        "bytes": 63884,
+        "sha256": "38b2af25fbc3e9b93a678dee0a6a15fed9d460dc4e10040aafa80660ef15d424"
+      },
+      "master_sha256": "3de87262fa9c08e0fc5abe128327724beb01d47569e4aad121d8d50b9d741da5",
+      "width": 1060,
+      "height": 1080,
+      "credit": {
+        "author": "desertnaturalist",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/196782438",
+        "attribution": "Photo: desertnaturalist, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "chalcophaps-indica-female-1",
+      "species_id": "slb-chalcophaps-indica",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-chalcophaps-indica/chalcophaps-indica-female-1.92be6cb2.full.webp",
+        "bytes": 35608,
+        "sha256": "92be6cb2d2c28d9855e307abe99ea8448603c5fb3bba3b685f1b6fccc3aaeccb"
+      },
+      "master_sha256": "3d0bce41c5673011ecb8c9c20815f1b7d7c232f6d0b16d942029f28719819e04",
+      "width": 1080,
+      "height": 810,
+      "credit": {
+        "author": "Eamon Corbett",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/113165977",
+        "attribution": "Photo: Eamon Corbett, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "chalcophaps-indica-male-1",
+      "species_id": "slb-chalcophaps-indica",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-chalcophaps-indica/chalcophaps-indica-male-1.82a6cc16.thumb.webp",
+        "bytes": 3938,
+        "sha256": "82a6cc16d24a0b4d75234d8505073cab1123fa464701d0a90c49e163ccd3175c"
+      },
+      "full": {
+        "path": "media/slb-chalcophaps-indica/chalcophaps-indica-male-1.59a4a523.full.webp",
+        "bytes": 28440,
+        "sha256": "59a4a523f21a4832d53f9e9d6f87e49e31db206f1687f615c7c4fc86a8ca55e7"
+      },
+      "master_sha256": "65f4e98d1755779901b76317e7f2eb6c76b08c511562caf59187fa6a7e9dc741",
+      "width": 1080,
+      "height": 722,
+      "credit": {
+        "author": "Christoph Moning",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/92424548",
+        "attribution": "Photo: Christoph Moning, CC BY 4.0, via iNaturalist",
         "replace_before_launch": false
       }
     },
@@ -482,6 +750,118 @@
       }
     },
     {
+      "image_id": "clamator-coromandus-adult-1",
+      "species_id": "slb-clamator-coromandus",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-clamator-coromandus/clamator-coromandus-adult-1.390e0c7d.thumb.webp",
+        "bytes": 8998,
+        "sha256": "390e0c7d9882ffc815be0170db3d53f54d4776b6e7030e30e9cc96513f8057d0"
+      },
+      "full": {
+        "path": "media/slb-clamator-coromandus/clamator-coromandus-adult-1.aaab8e83.full.webp",
+        "bytes": 70822,
+        "sha256": "aaab8e83ad64a8c22a62b880cc0615c8f9cf98c94aecef4883d6386695dd04df"
+      },
+      "master_sha256": "2ad981aa3e24dd88b88c1ebb7d90d63584cafd9925a437585aa40d0955314887",
+      "width": 1080,
+      "height": 810,
+      "credit": {
+        "author": "Aravinth",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/92278824",
+        "attribution": "Photo: Aravinth, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "clamator-jacobinus-adult-1",
+      "species_id": "slb-clamator-jacobinus",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-clamator-jacobinus/clamator-jacobinus-adult-1.085b0fed.thumb.webp",
+        "bytes": 10024,
+        "sha256": "085b0fed7cf2d69364ee950a2842020671fd05b13a03e82beafeed7a0781c9fb"
+      },
+      "full": {
+        "path": "media/slb-clamator-jacobinus/clamator-jacobinus-adult-1.8eaf16a0.full.webp",
+        "bytes": 77874,
+        "sha256": "8eaf16a00686c9d241a9fe372efdce6988adadd5c536cb7331f19bcfeffcbb10"
+      },
+      "master_sha256": "bb6cc91b087bc8657ed4504fff35926c49471134095cff2fcdf43a2dc39ce08d",
+      "width": 1080,
+      "height": 810,
+      "credit": {
+        "author": "Eamon Corbett",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/113036556",
+        "attribution": "Photo: Eamon Corbett, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "columba-livia-adult-1",
+      "species_id": "slb-columba-livia",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-columba-livia/columba-livia-adult-1.0254128f.thumb.webp",
+        "bytes": 12132,
+        "sha256": "0254128f09bea02d84c9d68c50283fb1b74eb4bd8ce31977808590a5e47c96a3"
+      },
+      "full": {
+        "path": "media/slb-columba-livia/columba-livia-adult-1.0e7ba4f3.full.webp",
+        "bytes": 94818,
+        "sha256": "0e7ba4f37dfae4b21c2e23f0ec1f71ff4c1789639daa6c99990d523d08667c24"
+      },
+      "master_sha256": "a85fd0a3c79b377be9b197f8bd9640e62a6a0072aaeac37cfb827f72aff269c5",
+      "width": 1080,
+      "height": 810,
+      "credit": {
+        "author": "William Stephens",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/62662648",
+        "attribution": "Photo: William Stephens, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "columba-torringtoniae-adult-1",
+      "species_id": "slb-columba-torringtoniae",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-columba-torringtoniae/columba-torringtoniae-adult-1.e15e1269.thumb.webp",
+        "bytes": 8566,
+        "sha256": "e15e126924250109342a1514d76fb6413876a482ad9aea12ddbf5356ed0b1a93"
+      },
+      "full": {
+        "path": "media/slb-columba-torringtoniae/columba-torringtoniae-adult-1.5fb9c461.full.webp",
+        "bytes": 68054,
+        "sha256": "5fb9c461994fffc7c5dfcc9aadff10516c65a88307f3f02adf86275286debc8c"
+      },
+      "master_sha256": "3b67b1faf50673a8d021f6025fd80133dabaa6514390f63547c3b6aa14e50de0",
+      "width": 873,
+      "height": 1000,
+      "credit": {
+        "author": "avocat",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/258748577",
+        "attribution": "Photo: avocat, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
       "image_id": "copsychus-saularis-female-1",
       "species_id": "slb-copsychus-saularis",
       "plumage_key": "female",
@@ -562,6 +942,34 @@
       }
     },
     {
+      "image_id": "cuculus-micropterus-adult-1",
+      "species_id": "slb-cuculus-micropterus",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-cuculus-micropterus/cuculus-micropterus-adult-1.37eb0a46.thumb.webp",
+        "bytes": 5412,
+        "sha256": "37eb0a466815bf8d58ffdae35be52733958b4705c1aeefc7e36e6a4d66890289"
+      },
+      "full": {
+        "path": "media/slb-cuculus-micropterus/cuculus-micropterus-adult-1.3a5f7076.full.webp",
+        "bytes": 36758,
+        "sha256": "3a5f7076312dfbf271cdf44821d3a08d21cd89125aa23d6b7bda85e146215447"
+      },
+      "master_sha256": "4c6db696bad03d20ba92d452cd46f3e489bdb8be1453e723c3d53f0da6252e01",
+      "width": 732,
+      "height": 1080,
+      "credit": {
+        "author": "Jean Jacques Godon",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/471363442",
+        "attribution": "Photo: Jean Jacques Godon, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
       "image_id": "cypsiurus-balasiensis-adult-1",
       "species_id": "slb-cypsiurus-balasiensis",
       "plumage_key": "adult",
@@ -590,6 +998,62 @@
       }
     },
     {
+      "image_id": "dendrocygna-bicolor-adult-1",
+      "species_id": "slb-dendrocygna-bicolor",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-dendrocygna-bicolor/dendrocygna-bicolor-adult-1.f4186041.thumb.webp",
+        "bytes": 6124,
+        "sha256": "f41860413847b353a9d5e237ae2979daf95179ba479fdd9ecbae239d57347185"
+      },
+      "full": {
+        "path": "media/slb-dendrocygna-bicolor/dendrocygna-bicolor-adult-1.26070b87.full.webp",
+        "bytes": 40884,
+        "sha256": "26070b87a3561d0ac643b48c9593c4e210f196ce8af2e46e3722b8d1f6f35a15"
+      },
+      "master_sha256": "9ddba418989ccc34852f59d7bdf42b2f9ae2908f158515924b518dc797c40255",
+      "width": 1080,
+      "height": 771,
+      "credit": {
+        "author": "Tisha Mukherjee",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Fulvous_Whistling-Duck_by_Tisha_Mukherjee_01.jpg",
+        "attribution": "Photo: Tisha Mukherjee, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "dendrocygna-javanica-adult-1",
+      "species_id": "slb-dendrocygna-javanica",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-dendrocygna-javanica/dendrocygna-javanica-adult-1.73f95aad.thumb.webp",
+        "bytes": 8480,
+        "sha256": "73f95aade64a33d893f197a3decfd6a1d25bac4259222aad061d4146d6321a97"
+      },
+      "full": {
+        "path": "media/slb-dendrocygna-javanica/dendrocygna-javanica-adult-1.3e86050c.full.webp",
+        "bytes": 83920,
+        "sha256": "3e86050cd14366ef6ea636e68f5acdc09b914c4ce322275dacd5ffc05d6d1e52"
+      },
+      "master_sha256": "fdad888f4fd047d84a5cc1ff2815228f72f94a14453458c03d0b85d7040b302a",
+      "width": 1080,
+      "height": 809,
+      "credit": {
+        "author": "William Stephens",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/62657643",
+        "attribution": "Photo: William Stephens, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
       "image_id": "dromas-ardeola-adult-1",
       "species_id": "slb-dromas-ardeola",
       "plumage_key": "adult",
@@ -614,6 +1078,34 @@
         "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Crab_plover_1.jpg",
         "attribution": "Photo: afsarnayakkan, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "ducula-aenea-adult-1",
+      "species_id": "slb-ducula-aenea",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-ducula-aenea/ducula-aenea-adult-1.fd73fa39.thumb.webp",
+        "bytes": 5462,
+        "sha256": "fd73fa399dafa1810558e6002abd3f54dd47186559c5031c54fcb7f1a62dae35"
+      },
+      "full": {
+        "path": "media/slb-ducula-aenea/ducula-aenea-adult-1.abe8469e.full.webp",
+        "bytes": 41966,
+        "sha256": "abe8469ebc3f51490f89eed67af123a8b8c3998717d31277abb99ead8b9e7206"
+      },
+      "master_sha256": "16271fb86f8147ac4b3d2082938ab4351cfa0f91e5f82af2314e2be9736fdb17",
+      "width": 1080,
+      "height": 810,
+      "credit": {
+        "author": "Ishan Sandamal",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Green_imperial_pigeon,_Sri_Lanka_2020-05-03.jpg",
+        "attribution": "Photo: Ishan Sandamal, CC BY-SA 4.0, via Wikimedia Commons",
         "replace_before_launch": false
       }
     },
@@ -746,6 +1238,34 @@
         "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Asian_koel_(male)_-_Sri_Lanka_-_01.jpg",
         "attribution": "Photo: Rehman Abubakr, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "francolinus-pictus-adult-1",
+      "species_id": "slb-francolinus-pictus",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-francolinus-pictus/francolinus-pictus-adult-1.f01ece51.thumb.webp",
+        "bytes": 20922,
+        "sha256": "f01ece510581b762a954ba7bf09c3f155e60be32a22516ec832948f203c0824a"
+      },
+      "full": {
+        "path": "media/slb-francolinus-pictus/francolinus-pictus-adult-1.4df8ddef.full.webp",
+        "bytes": 192580,
+        "sha256": "4df8ddeffc6610638c76da5e6f44bbeab1e9a8f2be42f4ed48a786e1d727da2f"
+      },
+      "master_sha256": "ae1fa31249dac674e6d2a525fe377567bda6888ccfd8f2ce86d8f0e86bba4dae",
+      "width": 1080,
+      "height": 1064,
+      "credit": {
+        "author": "Sri Srikumar",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://www.inaturalist.org/photos/713013973",
+        "attribution": "Photo: Sri Srikumar, CC0 1.0, via iNaturalist",
         "replace_before_launch": false
       }
     },
@@ -902,6 +1422,34 @@
         "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Common_Moorhen_(Gallinula_chloropus)_juvenile.jpg",
         "attribution": "Photo: Charles J. Sharp, CC BY-SA 3.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "galloperdix-bicalcarata-female-1",
+      "species_id": "slb-galloperdix-bicalcarata",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-galloperdix-bicalcarata/galloperdix-bicalcarata-female-1.d5c8aefc.thumb.webp",
+        "bytes": 12236,
+        "sha256": "d5c8aefc690dae5569f7f7295a8eca573249d6e2c40a6845057ade10ee27ce97"
+      },
+      "full": {
+        "path": "media/slb-galloperdix-bicalcarata/galloperdix-bicalcarata-female-1.5b7fae2c.full.webp",
+        "bytes": 117194,
+        "sha256": "5b7fae2c438c229211ffafbd0931f6937465f41aaddc51c000ee95d2ef96b0aa"
+      },
+      "master_sha256": "c5168421eb792d1c9e30621d5639d156f9c0bac9d7f7dcf7b1a3528672dd1206",
+      "width": 1080,
+      "height": 913,
+      "credit": {
+        "author": "Michael Hurben",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_Spurfowl,_Siharaja_Forest_Reserve,_Sabaragamuwa_Palata,_Sri_Lanka_(cropped).jpg",
+        "attribution": "Photo: Michael Hurben, CC BY-SA 4.0, via Wikimedia Commons",
         "replace_before_launch": false
       }
     },
@@ -1306,6 +1854,134 @@
       }
     },
     {
+      "image_id": "mareca-penelope-eclipse-1",
+      "species_id": "slb-mareca-penelope",
+      "plumage_key": "eclipse",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-mareca-penelope/mareca-penelope-eclipse-1.db39f362.full.webp",
+        "bytes": 88940,
+        "sha256": "db39f362dd1ff4c99b71ab7b6abab648a0926c391354b2a5e69b82465e657293"
+      },
+      "master_sha256": "6f95520a078e6af0a3a5982cb16fdfeae0051b83b14e688bbc14612f5e0fc8af",
+      "width": 1080,
+      "height": 885,
+      "credit": {
+        "author": "Alpsdake",
+        "licence": "CC-BY-SA-3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Mareca_penelope_eclipse.jpg",
+        "attribution": "Photo: Alpsdake, CC BY-SA 3.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "mareca-penelope-female-1",
+      "species_id": "slb-mareca-penelope",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-mareca-penelope/mareca-penelope-female-1.b0ab2db3.full.webp",
+        "bytes": 88998,
+        "sha256": "b0ab2db3242fe2f2622628f06010d867bec136b49b55ad8c521157c7a0f0a256"
+      },
+      "master_sha256": "ea9235e3ed96022e9bfdca16e3f1a6195c6f68910367f3869511fff455bf2f5a",
+      "width": 1080,
+      "height": 720,
+      "credit": {
+        "author": "Charles J. Sharp",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Eurasian_wigeon_(Mareca_penelope)_female_Akureyri.jpg",
+        "attribution": "Photo: Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "mareca-penelope-male-1",
+      "species_id": "slb-mareca-penelope",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-mareca-penelope/mareca-penelope-male-1.a2fa821d.thumb.webp",
+        "bytes": 4834,
+        "sha256": "a2fa821db9c0a597b81d959641fb60564fcd3f334799baa1b93ab1b3e0cb3a33"
+      },
+      "full": {
+        "path": "media/slb-mareca-penelope/mareca-penelope-male-1.b78bf7ba.full.webp",
+        "bytes": 60422,
+        "sha256": "b78bf7ba53f725b9a5b5b4e9c7bf7915ec4c2d465a878a21d61ec976f9554a9b"
+      },
+      "master_sha256": "e98d4525841c3a87eb5e849e98a16bf243293f19973d827d95eaa9464d6fdace",
+      "width": 1080,
+      "height": 751,
+      "credit": {
+        "author": "Nimged",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Male_Eurasian_Wigeon_Mareca_penelope,_Finland.jpg",
+        "attribution": "Photo: Nimged, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "nettapus-coromandelianus-female-1",
+      "species_id": "slb-nettapus-coromandelianus",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-nettapus-coromandelianus/nettapus-coromandelianus-female-1.c5045296.full.webp",
+        "bytes": 155940,
+        "sha256": "c5045296fed2afd08d263033cbce09e30a22e1485fe13bc60a8fc16f3ee26cdd"
+      },
+      "master_sha256": "31e3f62bb12776d27dfadbba6ab2bd1413c4c0b08dee5cbd6e54236919b3f002",
+      "width": 1080,
+      "height": 900,
+      "credit": {
+        "author": "Mayela y Ramón",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Nettapus_coromandelianus_331024475.jpg",
+        "attribution": "Photo: Mayela y Ramón, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "nettapus-coromandelianus-male-1",
+      "species_id": "slb-nettapus-coromandelianus",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-nettapus-coromandelianus/nettapus-coromandelianus-male-1.8dda640c.thumb.webp",
+        "bytes": 7172,
+        "sha256": "8dda640c34320c0698e1ef57e2d6251a6b16a4b66370c98f7e15211b1f62c16f"
+      },
+      "full": {
+        "path": "media/slb-nettapus-coromandelianus/nettapus-coromandelianus-male-1.0c0b15ed.full.webp",
+        "bytes": 18940,
+        "sha256": "0c0b15ed99970b90b8bb8cc4e281cc4003e6815d62cb62f1fe79717bfe03bcbe"
+      },
+      "master_sha256": "5bd4d72078b439212d6af2ebe1e67ab3d3df740a8aa10b5c867079545b401ccf",
+      "width": 419,
+      "height": 299,
+      "credit": {
+        "author": "Sri Srikumar",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://www.inaturalist.org/photos/676934643",
+        "attribution": "Photo: Sri Srikumar, CC0 1.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
       "image_id": "numenius-phaeopus-adult-1",
       "species_id": "slb-numenius-phaeopus",
       "plumage_key": "adult",
@@ -1438,6 +2114,34 @@
       }
     },
     {
+      "image_id": "ortygornis-pondicerianus-adult-1",
+      "species_id": "slb-ortygornis-pondicerianus",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-ortygornis-pondicerianus/ortygornis-pondicerianus-adult-1.1c28e7a7.thumb.webp",
+        "bytes": 8650,
+        "sha256": "1c28e7a74f378a315e7f9a4a3236635661a2c47114f41e5888617e1231514394"
+      },
+      "full": {
+        "path": "media/slb-ortygornis-pondicerianus/ortygornis-pondicerianus-adult-1.9abf5fb5.full.webp",
+        "bytes": 86032,
+        "sha256": "9abf5fb52e00c3bdc14e765ab7754b773a4eb13779e2d1c3da9a83b29c0a5d5a"
+      },
+      "master_sha256": "2163c92bbc73c0eb69c9f5bf316f978f6cea72094af3d41c1e7675354c940df3",
+      "width": 1080,
+      "height": 707,
+      "credit": {
+        "author": "Aravinth",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/628537258",
+        "attribution": "Photo: Aravinth, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
       "image_id": "pavo-cristatus-female-1",
       "species_id": "slb-pavo-cristatus",
       "plumage_key": "female",
@@ -1486,6 +2190,62 @@
         "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Indian_peafowl_(Pavo_cristatus)_male.jpg",
         "attribution": "Photo: Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "phaenicophaeus-pyrrhocephalus-adult-1",
+      "species_id": "slb-phaenicophaeus-pyrrhocephalus",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-phaenicophaeus-pyrrhocephalus/phaenicophaeus-pyrrhocephalus-adult-1.a3f55175.thumb.webp",
+        "bytes": 11370,
+        "sha256": "a3f551759e152e587f571333f4cc8d26c2a85d1ca35c148776e715f7a0240b49"
+      },
+      "full": {
+        "path": "media/slb-phaenicophaeus-pyrrhocephalus/phaenicophaeus-pyrrhocephalus-adult-1.0a17b982.full.webp",
+        "bytes": 97478,
+        "sha256": "0a17b98273f6c92a3121017ec48c0032d0ef44549f433171540a73f93de5b1a1"
+      },
+      "master_sha256": "36f218025e0080a27efcc2fcdc3d3c142ed35ab0fa9bf9645aac73b0b03ffd3c",
+      "width": 1080,
+      "height": 809,
+      "credit": {
+        "author": "Eamon Corbett",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/113165546",
+        "attribution": "Photo: Eamon Corbett, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "phaenicophaeus-viridirostris-adult-1",
+      "species_id": "slb-phaenicophaeus-viridirostris",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-phaenicophaeus-viridirostris/phaenicophaeus-viridirostris-adult-1.1b8b6096.thumb.webp",
+        "bytes": 10858,
+        "sha256": "1b8b6096518c65ff52d2ad868d2d8fcc76bd792aed9948c8096acf6b0a2d56e3"
+      },
+      "full": {
+        "path": "media/slb-phaenicophaeus-viridirostris/phaenicophaeus-viridirostris-adult-1.7bad25a2.full.webp",
+        "bytes": 79504,
+        "sha256": "7bad25a2afbd3d92fdf74e8b6f86ea6ce78ce176b37544e05afdc3ea692d9c2c"
+      },
+      "master_sha256": "a1aa642d3a835df8af589047db55251269555a77636d1e43ba1b0522d3abdcdd",
+      "width": 810,
+      "height": 1080,
+      "credit": {
+        "author": "William Stephens",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/62657158",
+        "attribution": "Photo: William Stephens, CC BY 4.0, via iNaturalist",
         "replace_before_launch": false
       }
     },
@@ -1730,6 +2490,82 @@
       }
     },
     {
+      "image_id": "spatula-clypeata-eclipse-1",
+      "species_id": "slb-spatula-clypeata",
+      "plumage_key": "eclipse",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-spatula-clypeata/spatula-clypeata-eclipse-1.97e34e60.full.webp",
+        "bytes": 63690,
+        "sha256": "97e34e60cfc7712767089d71461f96cab679a816ee9eb1bc7deb808d7d76091d"
+      },
+      "master_sha256": "11eb046975240a97d88eca4bfd22436aa4d1271ed1d2cd3738a6d879fb555390",
+      "width": 1080,
+      "height": 721,
+      "credit": {
+        "author": "Becky Matsubara",
+        "licence": "CC-BY-2.0",
+        "licence_url": "https://creativecommons.org/licenses/by/2.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Northern_Shoveler_(m),_eclipse_plumage_(23491751463).jpg",
+        "attribution": "Photo: Becky Matsubara, CC BY 2.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "spatula-clypeata-female-1",
+      "species_id": "slb-spatula-clypeata",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-spatula-clypeata/spatula-clypeata-female-1.5b1a1a1d.full.webp",
+        "bytes": 109044,
+        "sha256": "5b1a1a1d7f88428a872e13bd3334b1c82995a53e96562646dab635a6551f9d1b"
+      },
+      "master_sha256": "780fc5dc9d5dbba2cbbc7990dce1b82091ac994daa96312edbf605e3dfd7b56b",
+      "width": 1080,
+      "height": 720,
+      "credit": {
+        "author": "Charles J. Sharp",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Northern_shoveler_(Spatula_clypeata)_female_Marken.jpg",
+        "attribution": "Photo: Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "spatula-clypeata-male-1",
+      "species_id": "slb-spatula-clypeata",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-spatula-clypeata/spatula-clypeata-male-1.4b3e66af.thumb.webp",
+        "bytes": 5820,
+        "sha256": "4b3e66af82777ab1b783f8808fb1740c90c8875f0d8a65a011f0b6241576db30"
+      },
+      "full": {
+        "path": "media/slb-spatula-clypeata/spatula-clypeata-male-1.5b5e4b89.full.webp",
+        "bytes": 63294,
+        "sha256": "5b5e4b8975b0d4c6ab4dbdca9c310a3bb5545efb9a3a6fe90462c9db345222f4"
+      },
+      "master_sha256": "2cdfe6e48f452a3a34dcf4ee5a7cc92d8d905ed7d7598cfd358c0a21acdf6148",
+      "width": 1080,
+      "height": 720,
+      "credit": {
+        "author": "Charles J. Sharp",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Northern_shoveler_(Spatula_clypeata)_male_Marken.jpg",
+        "attribution": "Photo: Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
       "image_id": "spatula-querquedula-eclipse-1",
       "species_id": "slb-spatula-querquedula",
       "plumage_key": "eclipse",
@@ -1878,6 +2714,146 @@
         "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
         "source_url": "https://commons.wikimedia.org/wiki/File:Little_Tern_by_Tisha_Mukherjee_01.jpg",
         "attribution": "Photo: Tisha Mukherjee, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "streptopelia-decaocto-adult-1",
+      "species_id": "slb-streptopelia-decaocto",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-streptopelia-decaocto/streptopelia-decaocto-adult-1.402c2ea7.thumb.webp",
+        "bytes": 2984,
+        "sha256": "402c2ea74cd9d87d0d5e5f14ee793ca0e569a1ab0a5a395e7deeb004af8d391f"
+      },
+      "full": {
+        "path": "media/slb-streptopelia-decaocto/streptopelia-decaocto-adult-1.27e6bfaa.full.webp",
+        "bytes": 23698,
+        "sha256": "27e6bfaaef4925f87b6bcd79ea17fd08b7627099c4e02997b34b72e06ac79be8"
+      },
+      "master_sha256": "50c35546a3716ab2f85a13e8b5a22354bffb26793664e8f0d2fcac58dec70ce6",
+      "width": 1080,
+      "height": 821,
+      "credit": {
+        "author": "Sri Srikumar",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://www.inaturalist.org/photos/676339919",
+        "attribution": "Photo: Sri Srikumar, CC0 1.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "surniculus-dicruroides-adult-1",
+      "species_id": "slb-surniculus-dicruroides",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-surniculus-dicruroides/surniculus-dicruroides-adult-1.44d4fafa.thumb.webp",
+        "bytes": 5200,
+        "sha256": "44d4fafa197ee06a1a49f4e15f1cdd7960630bef3bdb3a443406575fc9f7fb54"
+      },
+      "full": {
+        "path": "media/slb-surniculus-dicruroides/surniculus-dicruroides-adult-1.9dd1ea61.full.webp",
+        "bytes": 37254,
+        "sha256": "9dd1ea6114c0d048d669fc20528980cf7435c655c61fb46b8a0d4f0e6d103d79"
+      },
+      "master_sha256": "911bb6b8b31ee7d088d5e29b523c1a8b19a2274f28f9c7a0d590e2a886b9bc36",
+      "width": 1080,
+      "height": 743,
+      "credit": {
+        "author": "Griha Hasanov",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/326697523",
+        "attribution": "Photo: Griha Hasanov, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "synoicus-chinensis-male-1",
+      "species_id": "slb-synoicus-chinensis",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-synoicus-chinensis/synoicus-chinensis-male-1.fb63618f.thumb.webp",
+        "bytes": 5726,
+        "sha256": "fb63618fe19262d86c706a2547e7ade389fc24af41da548d164a6fb366581fe0"
+      },
+      "full": {
+        "path": "media/slb-synoicus-chinensis/synoicus-chinensis-male-1.fd0a21d7.full.webp",
+        "bytes": 56046,
+        "sha256": "fd0a21d709c56499f3c803df15a52f4846f4e0bf05b0d85805053f5f187b44ad"
+      },
+      "master_sha256": "39942e7e2b7feeb552549b9b928084db79d9536c52d900db16eb8e7ab7727e45",
+      "width": 1080,
+      "height": 811,
+      "credit": {
+        "author": "Aviceda",
+        "licence": "CC-BY-SA-3.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Blue-breasted_Quail_Samcem_oct04.JPG",
+        "attribution": "Photo: Aviceda, CC BY-SA 3.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "taccocua-leschenaultii-adult-1",
+      "species_id": "slb-taccocua-leschenaultii",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-taccocua-leschenaultii/taccocua-leschenaultii-adult-1.b9de5ac1.thumb.webp",
+        "bytes": 9486,
+        "sha256": "b9de5ac17203869259b33aa4398bbf5acd18893538d2f73b9928f38db38791fc"
+      },
+      "full": {
+        "path": "media/slb-taccocua-leschenaultii/taccocua-leschenaultii-adult-1.83a95969.full.webp",
+        "bytes": 87218,
+        "sha256": "83a959696b3666a0ec06f8a28337f0304632474a08108c7805258e0d7d0fce52"
+      },
+      "master_sha256": "7f3045bf2d5441e6c0aa0d8fb0345f2e52bf919a875da5e8f9fb4632bbcb61b2",
+      "width": 803,
+      "height": 1070,
+      "credit": {
+        "author": "Sri Srikumar",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://www.inaturalist.org/photos/713015026",
+        "attribution": "Photo: Sri Srikumar, CC0 1.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "tachybaptus-ruficollis-breeding-1",
+      "species_id": "slb-tachybaptus-ruficollis",
+      "plumage_key": "breeding",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-tachybaptus-ruficollis/tachybaptus-ruficollis-breeding-1.8597eb09.thumb.webp",
+        "bytes": 4472,
+        "sha256": "8597eb0947df3976776c888a7742dc48418f6137acdfd67e114c707ba856d69b"
+      },
+      "full": {
+        "path": "media/slb-tachybaptus-ruficollis/tachybaptus-ruficollis-breeding-1.22441534.full.webp",
+        "bytes": 40342,
+        "sha256": "22441534edeee1b5eb6b67a4c41db02c21d87ceac6dc2394ac73812c735356b6"
+      },
+      "master_sha256": "140758407ac3dbe51523908df07e155f003287856ab528f46df40c77ac4d9285",
+      "width": 1080,
+      "height": 720,
+      "credit": {
+        "author": "AdrianRanasinghe",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:PSX_20200504_191431.jpg",
+        "attribution": "Photo: AdrianRanasinghe, CC BY-SA 4.0, via Wikimedia Commons",
         "replace_before_launch": false
       }
     },
@@ -2110,6 +3086,190 @@
         "licence_url": "https://creativecommons.org/licenses/by/4.0/",
         "source_url": "https://www.inaturalist.org/photos/262144353",
         "attribution": "Photo: avocat, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "treron-bicinctus-female-1",
+      "species_id": "slb-treron-bicinctus",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-treron-bicinctus/treron-bicinctus-female-1.ff1059e9.full.webp",
+        "bytes": 34402,
+        "sha256": "ff1059e91f17927bfdc2e650bad1336b2a03767f3772f9c49532bbdc43c79f70"
+      },
+      "master_sha256": "138aea69d75905757095dc87014ad9b34cd7693338c51212be465bfdb3965e47",
+      "width": 1080,
+      "height": 963,
+      "credit": {
+        "author": "Jean-Paul Boerekamps",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://www.inaturalist.org/photos/111281867",
+        "attribution": "Photo: Jean-Paul Boerekamps, CC0 1.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "treron-bicinctus-male-1",
+      "species_id": "slb-treron-bicinctus",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-treron-bicinctus/treron-bicinctus-male-1.4f87dc9e.thumb.webp",
+        "bytes": 12428,
+        "sha256": "4f87dc9e701d251ecb127a47f9cf26fc1e87b331908a27da12233bd15ce53a59"
+      },
+      "full": {
+        "path": "media/slb-treron-bicinctus/treron-bicinctus-male-1.3ea42eb5.full.webp",
+        "bytes": 138178,
+        "sha256": "3ea42eb5590e38deb110eef248de4c9733de4903d55a080b036fce4b2cce0b91"
+      },
+      "master_sha256": "63bf632c289504c8abd4adf5b11b4e2992ae0c16443a3c2b45094e095f2374d6",
+      "width": 1080,
+      "height": 720,
+      "credit": {
+        "author": "Charles J. Sharp",
+        "licence": "CC-BY-SA-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Orange-breasted_green_pigeon_(Treron_bicinctus_leggei)_male.jpg",
+        "attribution": "Photo: Charles J. Sharp, CC BY-SA 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "treron-phoenicopterus-adult-1",
+      "species_id": "slb-treron-phoenicopterus",
+      "plumage_key": "adult",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-treron-phoenicopterus/treron-phoenicopterus-adult-1.05067493.thumb.webp",
+        "bytes": 3152,
+        "sha256": "05067493e57c19a3f861b9d0e407a966530b8d68767e833564d363c0faf45a12"
+      },
+      "full": {
+        "path": "media/slb-treron-phoenicopterus/treron-phoenicopterus-adult-1.72d59f48.full.webp",
+        "bytes": 9160,
+        "sha256": "72d59f484967d08d4a248bb4e45479b734adf5391a7d9619db9396486b9f537e"
+      },
+      "master_sha256": "b5b1c2e0fabca97fbc39fcc9466a4839f4d52ec34b56b03d07e8070f0e6fb4b3",
+      "width": 352,
+      "height": 486,
+      "credit": {
+        "author": "Sri Srikumar",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://www.inaturalist.org/photos/713581232",
+        "attribution": "Photo: Sri Srikumar, CC0 1.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "treron-pompadora-female-1",
+      "species_id": "slb-treron-pompadora",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-treron-pompadora/treron-pompadora-female-1.ec8990ea.full.webp",
+        "bytes": 68818,
+        "sha256": "ec8990eab4bfe9d47a945b9e668322b932243e9d510bfccb67258fd058fdfc61"
+      },
+      "master_sha256": "a0ed8c7eed26a8979120e71c3d6c12d39798ae648ed221fb7198eebf8136c0be",
+      "width": 1080,
+      "height": 863,
+      "credit": {
+        "author": "Tero Linjama",
+        "licence": "CC0-1.0",
+        "licence_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+        "source_url": "https://www.inaturalist.org/photos/447589661",
+        "attribution": "Photo: Tero Linjama, CC0 1.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "treron-pompadora-male-1",
+      "species_id": "slb-treron-pompadora",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-treron-pompadora/treron-pompadora-male-1.b720f6c1.thumb.webp",
+        "bytes": 7290,
+        "sha256": "b720f6c198181917069d61f90cf366e0d7cef4c29c448203d6d84984023ef28c"
+      },
+      "full": {
+        "path": "media/slb-treron-pompadora/treron-pompadora-male-1.e4505e4b.full.webp",
+        "bytes": 72686,
+        "sha256": "e4505e4b059ed89201020120cbc36eb8760c90cf627982860a628dc6f995f6a9"
+      },
+      "master_sha256": "3ec7ba6f0c2828f868b7b101c76cbacea1b40ff1b2c7e8335c0c759713dcb142",
+      "width": 1080,
+      "height": 608,
+      "credit": {
+        "author": "Satdeep Gill",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Sri_Lanka_green_pigeon_in_Kandy,_Sri_Lanka_-_02.jpg",
+        "attribution": "Photo: Satdeep Gill, CC BY 4.0, via Wikimedia Commons",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "turnix-suscitator-female-1",
+      "species_id": "slb-turnix-suscitator",
+      "plumage_key": "female",
+      "view": "perched",
+      "primary": false,
+      "thumb": null,
+      "full": {
+        "path": "media/slb-turnix-suscitator/turnix-suscitator-female-1.1c2f52b0.full.webp",
+        "bytes": 108050,
+        "sha256": "1c2f52b0e0e053e3623d98fdc94d5c6e6889d697068d3497055605c86acbe23b"
+      },
+      "master_sha256": "6fa7f5dfe6a78158254b58511f29b112c38b34f4af1001c3506a9c20ed306d6e",
+      "width": 995,
+      "height": 1080,
+      "credit": {
+        "author": "desertnaturalist",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://www.inaturalist.org/photos/196574823",
+        "attribution": "Photo: desertnaturalist, CC BY 4.0, via iNaturalist",
+        "replace_before_launch": false
+      }
+    },
+    {
+      "image_id": "turnix-suscitator-male-1",
+      "species_id": "slb-turnix-suscitator",
+      "plumage_key": "male",
+      "view": "perched",
+      "primary": true,
+      "thumb": {
+        "path": "media/slb-turnix-suscitator/turnix-suscitator-male-1.93e03d8c.thumb.webp",
+        "bytes": 1162,
+        "sha256": "93e03d8c09280f5df529b8fac10c4e520cf051de501fe93a354aa73fb8eff2a1"
+      },
+      "full": {
+        "path": "media/slb-turnix-suscitator/turnix-suscitator-male-1.9c636b20.full.webp",
+        "bytes": 11696,
+        "sha256": "9c636b208a61a064fc6dcc273ea2ae7ee824441da280d34b28142a504508180e"
+      },
+      "master_sha256": "32609bd83689ec29015023b883725bf0b1db151c8406b35cd5165ca07cde4ec2",
+      "width": 1080,
+      "height": 720,
+      "credit": {
+        "author": "Christoph Moning",
+        "licence": "CC-BY-4.0",
+        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Turnix_suscitator_92422787.jpg",
+        "attribution": "Photo: Christoph Moning, CC BY 4.0, via Wikimedia Commons",
         "replace_before_launch": false
       }
     },
