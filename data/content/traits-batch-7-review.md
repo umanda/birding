@@ -1,6 +1,6 @@
-# M8 traits batch 7: ornithologist summary for the owner (DRAFT)
+# M8 traits batch 7: ornithologist summary for the owner (approved by the owner, 2026-12-03)
 
-Status: **proposed**, not reviewed. Spec: `docs/specs/006-scale-to-all-species.md`. Rows: `traits.csv` (`review_status=proposed`).
+Status: **approved** by the owner on 2026-12-03. Spec: `docs/specs/006-scale-to-all-species.md`. Rows: `traits.csv` (`review_status=reviewed`).
 This hand-written summary comes before the generated `traits-review/batch-07.md`
 (`npm run traits:review-sheet -- --batch 7`), which is the source of truth for row-level review.
 
