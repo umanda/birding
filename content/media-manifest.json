@@ -482,34 +482,6 @@
       }
     },
     {
-      "image_id": "ardea-intermedia-adult-1",
-      "species_id": "slb-ardea-intermedia",
-      "plumage_key": "adult",
-      "view": "perched",
-      "primary": true,
-      "thumb": {
-        "path": "media/slb-ardea-intermedia/ardea-intermedia-adult-1.566fc1c3.thumb.webp",
-        "bytes": 6976,
-        "sha256": "566fc1c32478a93cc43f6e8696cc2eda6f20a44c237b1010bc2e7756369ed374"
-      },
-      "full": {
-        "path": "media/slb-ardea-intermedia/ardea-intermedia-adult-1.e866730e.full.webp",
-        "bytes": 53374,
-        "sha256": "e866730eb0b4b36d20343d0b6b2464f38be4e082f1a3d0243965bd6a3907c838"
-      },
-      "master_sha256": "7419f221ee46c4b499ee39dc7a31aa7704eeb29f6c282a19d83853facbde6f52",
-      "width": 1080,
-      "height": 810,
-      "credit": {
-        "author": "William Stephens",
-        "licence": "CC-BY-4.0",
-        "licence_url": "https://creativecommons.org/licenses/by/4.0/",
-        "source_url": "https://www.inaturalist.org/photos/62231222",
-        "attribution": "Photo: William Stephens, CC BY 4.0, via iNaturalist",
-        "replace_before_launch": false
-      }
-    },
-    {
       "image_id": "ardea-purpurea-adult-1",
       "species_id": "slb-ardea-purpurea",
       "plumage_key": "adult",
