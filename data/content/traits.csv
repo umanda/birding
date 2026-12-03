@@ -3281,3 +3281,526 @@ slb-caprimulgus-indicus,commonness,wet_midhill:uncommon,,expert:ornithologist,me
 slb-caprimulgus-indicus,commonness,montane:uncommon,,expert:ornithologist,low,reviewed,
 slb-caprimulgus-indicus,commonness,wet_lowland:scarce,,expert:ornithologist,low,reviewed,
 slb-caprimulgus-indicus,commonness,intermediate:scarce,,expert:ornithologist,low,reviewed,
+slb-harpactes-fasciatus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wet-zone rainforests; Sinharaja
+slb-harpactes-fasciatus,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: foothill forests; Kitulgala
+slb-harpactes-fasciatus,zone,montane,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: locally up to about 1800 m
+slb-harpactes-fasciatus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: suitable moist forest elsewhere
+slb-harpactes-fasciatus,habitat,forest,,workbook:species_description,high,reviewed,evergreen and moist deciduous forest
+slb-harpactes-fasciatus,size,XL,,workbook:species_description,high,reviewed,about 31-32 cm
+slb-harpactes-fasciatus,colour,black,male,workbook:male_female_identification,high,reviewed,dark head and breast
+slb-harpactes-fasciatus,colour,red,male,workbook:male_female_identification,high,reviewed,crimson lower breast and belly; white breast band omitted
+slb-harpactes-fasciatus,colour,rufous,male,workbook:species_description,medium,reviewed,warm orange-brown upperparts
+slb-harpactes-fasciatus,colour,brown,female,workbook:male_female_identification,high,reviewed,warm brown head and upperparts
+slb-harpactes-fasciatus,colour,rufous,female,workbook:male_female_identification,medium,reviewed,orange-brown tones; buff below
+slb-harpactes-fasciatus,colour,brown,juvenile,workbook:juvenile_immature_plumage,medium,reviewed,duller and browner; may resemble the female
+slb-harpactes-fasciatus,behaviour,tree_bush,,workbook:species_description,high,reviewed,sits quietly in the mid-storey
+slb-harpactes-fasciatus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-harpactes-fasciatus,commonness,wet_lowland:uncommon,,expert:ornithologist,medium,reviewed,
+slb-harpactes-fasciatus,commonness,wet_midhill:uncommon,,expert:ornithologist,medium,reviewed,
+slb-harpactes-fasciatus,commonness,montane:scarce,,expert:ornithologist,low,reviewed,
+slb-harpactes-fasciatus,commonness,intermediate:scarce,,expert:ornithologist,low,reviewed,
+slb-coracias-benghalensis,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: most frequent in dry lowlands
+slb-coracias-benghalensis,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry and intermediate zones
+slb-coracias-benghalensis,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: less common and local in wet lowlands
+slb-coracias-benghalensis,zone,arid_coast_north,,expert:ornithologist,medium,reviewed,open coastal scrub and roadsides
+slb-coracias-benghalensis,habitat,open_country,,workbook:species_description,high,reviewed,open scrub grassland chena and cultivation
+slb-coracias-benghalensis,habitat,town_garden,,workbook:species_description,low,reviewed,coconut plantations and roadsides
+slb-coracias-benghalensis,size,L,,workbook:species_description,high,reviewed,about 26-27 cm
+slb-coracias-benghalensis,colour,blue,,workbook:species_description,high,reviewed,vivid blue and turquoise; sexes alike
+slb-coracias-benghalensis,colour,brown,,workbook:species_description,high,reviewed,brownish crown face and underparts
+slb-coracias-benghalensis,colour,purple,,workbook:species_description,medium,reviewed,deep purplish flight feathers and lilac tones
+slb-coracias-benghalensis,behaviour,perched_open,,workbook:field_spotting_tips,high,reviewed,roadside wires and fence posts
+slb-coracias-benghalensis,behaviour,aerial,,workbook:field_spotting_tips,medium,reviewed,blue wing panels show in flight
+slb-coracias-benghalensis,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-coracias-benghalensis,commonness,dry_lowland:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: most frequent in dry lowlands
+slb-coracias-benghalensis,commonness,intermediate:common,,expert:ornithologist,medium,reviewed,
+slb-coracias-benghalensis,commonness,wet_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: less common and local
+slb-coracias-benghalensis,commonness,arid_coast_north:common,,expert:ornithologist,medium,reviewed,
+slb-merops-philippinus,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: Bundala; Kalametiya; coastal wetlands
+slb-merops-philippinus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: coastal wetlands and open lowlands
+slb-merops-philippinus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: open lowlands
+slb-merops-philippinus,zone,intermediate,,expert:ornithologist,medium,reviewed,paddy and tank country in winter
+slb-merops-philippinus,habitat,freshwater,,workbook:species_description,high,reviewed,wetlands and riverbanks
+slb-merops-philippinus,habitat,coast,,workbook:species_description,high,reviewed,coastal areas and lagoons
+slb-merops-philippinus,habitat,open_country,,workbook:species_description,high,reviewed,open country scrub and farmland
+slb-merops-philippinus,size,L,,workbook:species_description,high,reviewed,about 23-30 cm including streamers spans L/XL
+slb-merops-philippinus,size,XL,,workbook:species_description,medium,reviewed,only with full tail streamers
+slb-merops-philippinus,colour,green,,workbook:species_description,high,reviewed,green body; sexes alike
+slb-merops-philippinus,colour,blue,,workbook:species_description,high,reviewed,blue tail and rump
+slb-merops-philippinus,colour,rufous,,workbook:species_description,high,reviewed,chestnut throat; black eye-stripe omitted
+slb-merops-philippinus,behaviour,aerial,,workbook:field_spotting_tips,high,reviewed,flocks hawk insects over lagoons and fields
+slb-merops-philippinus,behaviour,perched_open,,workbook:species_description,high,reviewed,exposed perches
+slb-merops-philippinus,month,all,,workbook:seasonality_months_seen,medium,reviewed,R/M: mainly October-March; a few birds stay or breed
+slb-merops-philippinus,commonness,arid_coast_north:common,,expert:ornithologist,medium,reviewed,in season
+slb-merops-philippinus,commonness,wet_lowland:common,,expert:ornithologist,medium,reviewed,in season
+slb-merops-philippinus,commonness,dry_lowland:common,,expert:ornithologist,medium,reviewed,in season
+slb-merops-philippinus,commonness,intermediate:uncommon,,expert:ornithologist,low,reviewed,
+slb-merops-orientalis,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: common resident in the dry zone
+slb-merops-orientalis,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: arid zone and coastal plains
+slb-merops-orientalis,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,
+slb-merops-orientalis,habitat,open_country,,workbook:species_description,high,reviewed,open dry country scrub farmland and grassland
+slb-merops-orientalis,habitat,coast,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,coastal plains
+slb-merops-orientalis,size,S,,workbook:species_description,high,reviewed,around 16-18 cm spans S/M
+slb-merops-orientalis,size,M,,workbook:species_description,high,reviewed,
+slb-merops-orientalis,colour,green,,workbook:species_description,high,reviewed,predominantly green; sexes alike
+slb-merops-orientalis,colour,blue,,workbook:species_description,high,reviewed,blue cheek and throat
+slb-merops-orientalis,colour,black,,workbook:species_description,medium,reviewed,black eye-stripe
+slb-merops-orientalis,behaviour,perched_open,,workbook:field_spotting_tips,high,reviewed,returns to wires and low exposed perches
+slb-merops-orientalis,behaviour,aerial,,workbook:species_description,high,reviewed,sallies after flying insects
+slb-merops-orientalis,month,all,,workbook:seasonality_months_seen,high,reviewed,resident throughout the year
+slb-merops-orientalis,commonness,dry_lowland:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: common resident
+slb-merops-orientalis,commonness,arid_coast_north:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,
+slb-merops-orientalis,commonness,intermediate:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,
+slb-merops-leschenaulti,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wet-zone forest reserves; forest near Colombo
+slb-merops-leschenaulti,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: lowlands to mid-hills; Kitulgala
+slb-merops-leschenaulti,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry-zone parks; Wilpattu; Yala
+slb-merops-leschenaulti,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: lowland and mid-elevation habitats
+slb-merops-leschenaulti,habitat,forest,,workbook:species_description,high,reviewed,open woodland and forest edges
+slb-merops-leschenaulti,habitat,open_country,,workbook:species_description,medium,reviewed,scrub and farmland
+slb-merops-leschenaulti,size,M,,workbook:species_description,high,reviewed,about 20-22 cm spans M/L
+slb-merops-leschenaulti,size,L,,workbook:species_description,high,reviewed,
+slb-merops-leschenaulti,colour,green,,workbook:species_description,high,reviewed,green upperparts; sexes alike
+slb-merops-leschenaulti,colour,rufous,,workbook:species_description,high,reviewed,chestnut crown and nape
+slb-merops-leschenaulti,colour,yellow,,workbook:species_description,high,reviewed,yellow throat; black eye-stripe omitted
+slb-merops-leschenaulti,behaviour,perched_open,,workbook:species_description,high,reviewed,hawks from a perch
+slb-merops-leschenaulti,behaviour,aerial,,workbook:species_description,medium,reviewed,
+slb-merops-leschenaulti,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-merops-leschenaulti,commonness,wet_lowland:uncommon,,expert:ornithologist,medium,reviewed,
+slb-merops-leschenaulti,commonness,wet_midhill:uncommon,,expert:ornithologist,medium,reviewed,
+slb-merops-leschenaulti,commonness,dry_lowland:common,,expert:ornithologist,medium,reviewed,
+slb-merops-leschenaulti,commonness,intermediate:uncommon,,expert:ornithologist,medium,reviewed,
+slb-upupa-epops,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: Bundala and coastal scrub
+slb-upupa-epops,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: open dry country
+slb-upupa-epops,habitat,open_country,,workbook:species_description,high,reviewed,open country dry scrub and cultivation
+slb-upupa-epops,habitat,coast,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,coastal scrub
+slb-upupa-epops,size,L,,workbook:species_description,high,reviewed,about 25-29 cm
+slb-upupa-epops,colour,brown,,workbook:species_description,high,reviewed,warm cinnamon-buff body; users may say orange; sexes alike
+slb-upupa-epops,colour,black,,workbook:species_description,high,reviewed,black-and-white barred wings and tail
+slb-upupa-epops,colour,white,,workbook:species_description,high,reviewed,
+slb-upupa-epops,behaviour,ground,,workbook:field_spotting_tips,high,reviewed,walks and probes the ground
+slb-upupa-epops,month,all,,workbook:seasonality_months_seen,medium,reviewed,R/M: residents plus winter migrants
+slb-upupa-epops,commonness,arid_coast_north:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: can be scarce and local
+slb-upupa-epops,commonness,dry_lowland:scarce,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: can be scarce and local
+slb-pelargopsis-capensis,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: more frequent in the dry zone; Habarana
+slb-pelargopsis-capensis,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: Wattala; Talangama
+slb-pelargopsis-capensis,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: Dambulla
+slb-pelargopsis-capensis,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: lower hills
+slb-pelargopsis-capensis,habitat,freshwater,,workbook:species_description,high,reviewed,rivers streams tanks and marshes
+slb-pelargopsis-capensis,habitat,coast,,workbook:species_description,medium,reviewed,lagoons and mangroves
+slb-pelargopsis-capensis,size,XL,,workbook:species_description,high,reviewed,about 35 cm
+slb-pelargopsis-capensis,colour,red,,workbook:species_description,high,reviewed,huge reddish-orange bill; sexes alike
+slb-pelargopsis-capensis,colour,rufous,,workbook:species_description,high,reviewed,chestnut head and underparts
+slb-pelargopsis-capensis,colour,blue,,workbook:species_description,high,reviewed,blue-green back and wings
+slb-pelargopsis-capensis,behaviour,perched_open,,workbook:field_spotting_tips,high,reviewed,motionless on a prominent waterside perch
+slb-pelargopsis-capensis,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-pelargopsis-capensis,commonness,dry_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: uncommon resident; more frequent in the dry zone
+slb-pelargopsis-capensis,commonness,wet_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: uncommon resident
+slb-pelargopsis-capensis,commonness,intermediate:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-pelargopsis-capensis,commonness,wet_midhill:scarce,,expert:ornithologist,low,reviewed,
+slb-halcyon-pileata,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: chiefly along the coast; Wadduwa
+slb-halcyon-pileata,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: other suitable coastal wetlands and estuaries
+slb-halcyon-pileata,habitat,coast,,workbook:species_description,high,reviewed,estuaries lagoons and mangroves
+slb-halcyon-pileata,habitat,freshwater,,workbook:species_description,medium,reviewed,other large water bodies
+slb-halcyon-pileata,size,L,,workbook:species_description,high,reviewed,about 28-31 cm spans L/XL
+slb-halcyon-pileata,size,XL,,workbook:species_description,high,reviewed,
+slb-halcyon-pileata,colour,black,,workbook:species_description,high,reviewed,glossy black cap; sexes alike
+slb-halcyon-pileata,colour,white,,workbook:species_description,high,reviewed,white neck and underparts
+slb-halcyon-pileata,colour,blue,,workbook:species_description,medium,reviewed,wb: lilac-purple back and wings and blue rump; looks deep violet-blue in life; red bill omitted
+slb-halcyon-pileata,behaviour,perched_open,,workbook:species_description,medium,reviewed,takes prey from a perch
+slb-halcyon-pileata,month,10,,workbook:seasonality_months_seen,medium,reviewed,wb: treat October-March as a broad window
+slb-halcyon-pileata,month,11,,workbook:seasonality_months_seen,high,reviewed,CBC record month
+slb-halcyon-pileata,month,12,,workbook:seasonality_months_seen,high,reviewed,
+slb-halcyon-pileata,month,1,,workbook:seasonality_months_seen,high,reviewed,
+slb-halcyon-pileata,month,2,,workbook:seasonality_months_seen,high,reviewed,CBC record month
+slb-halcyon-pileata,month,3,,workbook:seasonality_months_seen,medium,reviewed,
+slb-halcyon-pileata,commonness,wet_lowland:scarce,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: scarce migrant
+slb-halcyon-pileata,commonness,arid_coast_north:scarce,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-ceyx-erithaca,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wet-zone forest streams
+slb-ceyx-erithaca,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: foothill stream habitats
+slb-ceyx-erithaca,habitat,forest,,workbook:species_description,high,reviewed,shaded streams in mature forest
+slb-ceyx-erithaca,habitat,freshwater,,workbook:species_description,high,reviewed,streams pools and creeks inside forest
+slb-ceyx-erithaca,size,S,,workbook:species_description,high,reviewed,around 13-14 cm
+slb-ceyx-erithaca,colour,orange,,workbook:species_description,high,reviewed,orange-rufous underparts; sexes alike
+slb-ceyx-erithaca,colour,blue,,workbook:species_description,high,reviewed,turquoise-blue markings
+slb-ceyx-erithaca,colour,black,,workbook:species_description,medium,reviewed,blackish back; red bill omitted
+slb-ceyx-erithaca,behaviour,tree_bush,,workbook:species_description,high,reviewed,keeps low in dense streamside vegetation
+slb-ceyx-erithaca,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-ceyx-erithaca,commonness,wet_lowland:uncommon,,expert:ornithologist,low,reviewed,elusive
+slb-ceyx-erithaca,commonness,wet_midhill:scarce,,expert:ornithologist,low,reviewed,
+slb-alcedo-atthis,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: across much of Sri Lanka
+slb-alcedo-atthis,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-alcedo-atthis,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-alcedo-atthis,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-alcedo-atthis,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: less common in higher hills
+slb-alcedo-atthis,habitat,freshwater,,workbook:species_description,high,reviewed,streams rivers ponds and open wetlands
+slb-alcedo-atthis,size,S,,workbook:species_description,high,reviewed,about 16-17 cm spans S/M
+slb-alcedo-atthis,size,M,,workbook:species_description,high,reviewed,
+slb-alcedo-atthis,colour,blue,,workbook:species_description,high,reviewed,vivid blue upperparts; sexes differ only in bill
+slb-alcedo-atthis,colour,orange,,workbook:species_description,high,reviewed,orange underparts
+slb-alcedo-atthis,colour,white,,workbook:species_description,medium,reviewed,white throat
+slb-alcedo-atthis,behaviour,perched_open,,workbook:field_spotting_tips,high,reviewed,sits close to water on a low perch
+slb-alcedo-atthis,behaviour,aerial,,workbook:species_description,medium,reviewed,flies low over the water
+slb-alcedo-atthis,month,all,,workbook:seasonality_months_seen,high,reviewed,resident throughout the year
+slb-alcedo-atthis,commonness,wet_lowland:uncommon,,expert:ornithologist,medium,reviewed,wb: less often seen than White-throated Kingfisher
+slb-alcedo-atthis,commonness,intermediate:uncommon,,expert:ornithologist,medium,reviewed,
+slb-alcedo-atthis,commonness,dry_lowland:uncommon,,expert:ornithologist,medium,reviewed,
+slb-alcedo-atthis,commonness,arid_coast_north:uncommon,,expert:ornithologist,low,reviewed,
+slb-alcedo-atthis,commonness,wet_midhill:scarce,,expert:ornithologist,low,reviewed,wb: less common in higher hills
+slb-ceryle-rudis,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry-zone water bodies; Yala
+slb-ceryle-rudis,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: coastal areas and lagoons
+slb-ceryle-rudis,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: lowland wetlands
+slb-ceryle-rudis,zone,intermediate,,expert:ornithologist,medium,reviewed,tanks
+slb-ceryle-rudis,habitat,freshwater,,workbook:species_description,high,reviewed,tanks marshes and rivers
+slb-ceryle-rudis,habitat,coast,,workbook:species_description,high,reviewed,lagoons estuaries and coastal wetlands
+slb-ceryle-rudis,size,L,,workbook:species_description,high,reviewed,about 25 cm
+slb-ceryle-rudis,colour,black,,workbook:species_description,high,reviewed,bold black-and-white pattern; sexes differ in breast bands only
+slb-ceryle-rudis,colour,white,,workbook:species_description,high,reviewed,
+slb-ceryle-rudis,behaviour,aerial,,workbook:field_spotting_tips,high,reviewed,hovers over water before diving
+slb-ceryle-rudis,behaviour,perched_open,,workbook:species_description,high,reviewed,wires posts and branches
+slb-ceryle-rudis,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-ceryle-rudis,commonness,dry_lowland:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: common in dry-zone water bodies
+slb-ceryle-rudis,commonness,arid_coast_north:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: common in many coastal areas
+slb-ceryle-rudis,commonness,wet_lowland:uncommon,,expert:ornithologist,low,reviewed,
+slb-ceryle-rudis,commonness,intermediate:common,,expert:ornithologist,medium,reviewed,
+slb-alcedo-meninting,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wet-zone forest streams; Sinharaja
+slb-alcedo-meninting,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wooded foothills; Kitulgala
+slb-alcedo-meninting,habitat,forest,,workbook:species_description,high,reviewed,shaded streams in forest
+slb-alcedo-meninting,habitat,freshwater,,workbook:species_description,high,reviewed,
+slb-alcedo-meninting,size,S,,workbook:species_description,high,reviewed,about 16-18 cm spans S/M
+slb-alcedo-meninting,size,M,,workbook:species_description,high,reviewed,
+slb-alcedo-meninting,colour,blue,,workbook:species_description,high,reviewed,deep blue-green upperparts and bright blue ear-coverts; sexes alike
+slb-alcedo-meninting,colour,orange,,workbook:species_description,high,reviewed,orange underparts
+slb-alcedo-meninting,colour,white,,workbook:species_description,medium,reviewed,white throat
+slb-alcedo-meninting,behaviour,perched_open,,workbook:species_description,medium,reviewed,perches low above water
+slb-alcedo-meninting,behaviour,tree_bush,,workbook:field_spotting_tips,medium,reviewed,streamside perches in dense forest
+slb-alcedo-meninting,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-alcedo-meninting,commonness,wet_lowland:scarce,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: scarce resident
+slb-alcedo-meninting,commonness,wet_midhill:scarce,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-anthracoceros-coronatus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry-zone forests; Wilpattu; Yala; Udawalawe
+slb-anthracoceros-coronatus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: lowland forests; Sigiriya
+slb-anthracoceros-coronatus,habitat,forest,,workbook:species_description,high,reviewed,lowland and dry deciduous forest
+slb-anthracoceros-coronatus,habitat,open_country,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: agricultural mosaics
+slb-anthracoceros-coronatus,size,XXL,,workbook:species_description,high,reviewed,about 65-92 cm spans XXL/XXXL
+slb-anthracoceros-coronatus,size,XXXL,,workbook:species_description,high,reviewed,
+slb-anthracoceros-coronatus,colour,black,,workbook:species_description,high,reviewed,mostly black body; sexes alike in plumage
+slb-anthracoceros-coronatus,colour,white,,workbook:species_description,high,reviewed,white underparts tail sides and wing edges
+slb-anthracoceros-coronatus,colour,yellow,,expert:ornithologist,medium,reviewed,huge pale yellowish bill and casque; wb says pale
+slb-anthracoceros-coronatus,behaviour,tree_bush,,workbook:field_spotting_tips,high,reviewed,fruiting figs
+slb-anthracoceros-coronatus,behaviour,aerial,,workbook:field_spotting_tips,medium,reviewed,heavy wingbeats; white wing edges in flight
+slb-anthracoceros-coronatus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-anthracoceros-coronatus,commonness,dry_lowland:uncommon,,expert:ornithologist,medium,reviewed,
+slb-anthracoceros-coronatus,commonness,intermediate:scarce,,expert:ornithologist,low,reviewed,
+slb-psilopogon-zeylanicus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: lowland wooded country and gardens
+slb-psilopogon-zeylanicus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: intermediate-zone wooded country
+slb-psilopogon-zeylanicus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: across much of Sri Lanka
+slb-psilopogon-zeylanicus,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: less typical of the highest hills
+slb-psilopogon-zeylanicus,habitat,town_garden,,workbook:species_description,high,reviewed,gardens plantations and orchards
+slb-psilopogon-zeylanicus,habitat,forest,,workbook:species_description,high,reviewed,wooded country
+slb-psilopogon-zeylanicus,size,L,,workbook:species_description,high,reviewed,around 27 cm
+slb-psilopogon-zeylanicus,colour,green,,workbook:species_description,high,reviewed,green body; sexes alike
+slb-psilopogon-zeylanicus,colour,brown,,workbook:species_description,high,reviewed,brown head and throat with pale streaks
+slb-psilopogon-zeylanicus,colour,orange,,workbook:species_description,medium,reviewed,bare skin round the eye and bill base; yellowish to orange
+slb-psilopogon-zeylanicus,behaviour,tree_bush,,workbook:field_spotting_tips,high,reviewed,calls from the canopy; fruiting trees
+slb-psilopogon-zeylanicus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-psilopogon-zeylanicus,commonness,wet_lowland:common,,expert:ornithologist,medium,reviewed,wb: often seen in urban gardens
+slb-psilopogon-zeylanicus,commonness,intermediate:common,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-zeylanicus,commonness,dry_lowland:common,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-zeylanicus,commonness,wet_midhill:common,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-flavifrons,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wet zone; Sinharaja; Kitulgala
+slb-psilopogon-flavifrons,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: central highlands; Udawattakele
+slb-psilopogon-flavifrons,zone,montane,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: higher central hills
+slb-psilopogon-flavifrons,habitat,forest,,workbook:species_description,high,reviewed,wet-zone and hill forests
+slb-psilopogon-flavifrons,habitat,town_garden,,workbook:species_description,medium,reviewed,rural gardens and orchards near forest
+slb-psilopogon-flavifrons,size,M,,workbook:species_description,high,reviewed,about 21 cm
+slb-psilopogon-flavifrons,colour,green,,workbook:species_description,high,reviewed,sexes alike
+slb-psilopogon-flavifrons,colour,yellow,,workbook:species_description,high,reviewed,bright yellow forehead
+slb-psilopogon-flavifrons,colour,blue,,workbook:species_description,high,reviewed,blue face and throat
+slb-psilopogon-flavifrons,behaviour,tree_bush,,workbook:species_description,high,reviewed,often high in the canopy
+slb-psilopogon-flavifrons,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-psilopogon-flavifrons,commonness,wet_lowland:common,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-flavifrons,commonness,wet_midhill:common,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-flavifrons,commonness,montane:uncommon,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-haemacephalus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: common across the lowlands and towns
+slb-psilopogon-haemacephalus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,
+slb-psilopogon-haemacephalus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry-zone woodland; Udawalawe
+slb-psilopogon-haemacephalus,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: Tissamaharama (arid coast by the mapping rule)
+slb-psilopogon-haemacephalus,zone,wet_midhill,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-haemacephalus,habitat,town_garden,,workbook:species_description,high,reviewed,gardens groves parks and temple trees
+slb-psilopogon-haemacephalus,habitat,forest,,workbook:species_description,medium,reviewed,sparse woodland
+slb-psilopogon-haemacephalus,size,M,,workbook:species_description,high,reviewed,around 17 cm
+slb-psilopogon-haemacephalus,size,S,,workbook:species_description,medium,reviewed,around 17 cm sits on the S/M edge
+slb-psilopogon-haemacephalus,colour,green,,workbook:species_description,high,reviewed,sexes alike
+slb-psilopogon-haemacephalus,colour,red,,workbook:species_description,high,reviewed,crimson forehead and breast patch
+slb-psilopogon-haemacephalus,colour,yellow,,workbook:species_description,high,reviewed,yellow throat
+slb-psilopogon-haemacephalus,behaviour,tree_bush,,workbook:field_spotting_tips,high,reviewed,fruiting and flowering trees
+slb-psilopogon-haemacephalus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-psilopogon-haemacephalus,commonness,wet_lowland:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: common resident
+slb-psilopogon-haemacephalus,commonness,intermediate:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,
+slb-psilopogon-haemacephalus,commonness,dry_lowland:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,
+slb-psilopogon-haemacephalus,commonness,arid_coast_north:common,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: common around Tissamaharama
+slb-psilopogon-haemacephalus,commonness,wet_midhill:uncommon,,expert:ornithologist,low,reviewed,
+slb-psilopogon-rubricapillus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: lowland forest; Sinharaja
+slb-psilopogon-rubricapillus,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: foothills; Kitulgala
+slb-psilopogon-rubricapillus,zone,montane,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: upper central highlands; Ramboda
+slb-psilopogon-rubricapillus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: wet and dry zones
+slb-psilopogon-rubricapillus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: wet and dry zones
+slb-psilopogon-rubricapillus,habitat,forest,,workbook:species_description,high,reviewed,forest canopy and edges
+slb-psilopogon-rubricapillus,habitat,town_garden,,workbook:species_description,medium,reviewed,wooded gardens
+slb-psilopogon-rubricapillus,size,M,,workbook:species_description,high,reviewed,about 17 cm
+slb-psilopogon-rubricapillus,size,S,,workbook:species_description,medium,reviewed,about 17 cm sits on the S/M edge
+slb-psilopogon-rubricapillus,colour,green,,workbook:species_description,high,reviewed,sexes alike
+slb-psilopogon-rubricapillus,colour,red,,workbook:species_description,high,reviewed,crimson-red forehead
+slb-psilopogon-rubricapillus,colour,yellow,,workbook:species_description,high,reviewed,yellow round the eye and throat; pale blue cheek omitted
+slb-psilopogon-rubricapillus,behaviour,tree_bush,,workbook:field_spotting_tips,high,reviewed,high in leafy canopy
+slb-psilopogon-rubricapillus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-psilopogon-rubricapillus,commonness,wet_lowland:common,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-rubricapillus,commonness,wet_midhill:common,,expert:ornithologist,medium,reviewed,
+slb-psilopogon-rubricapillus,commonness,montane:uncommon,,expert:ornithologist,low,reviewed,
+slb-psilopogon-rubricapillus,commonness,intermediate:uncommon,,expert:ornithologist,low,reviewed,
+slb-psilopogon-rubricapillus,commonness,dry_lowland:scarce,,expert:ornithologist,low,reviewed,
+slb-yungipicus-nanus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry zone; Yala; Wilpattu
+slb-yungipicus-nanus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: intermediate zone; Sigiriya
+slb-yungipicus-nanus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: locally elsewhere
+slb-yungipicus-nanus,zone,arid_coast_north,,expert:ornithologist,low,reviewed,
+slb-yungipicus-nanus,habitat,forest,,workbook:species_description,high,reviewed,open woodland and forest edges
+slb-yungipicus-nanus,habitat,town_garden,,workbook:species_description,medium,reviewed,gardens and plantations
+slb-yungipicus-nanus,habitat,open_country,,workbook:species_description,medium,reviewed,scrub
+slb-yungipicus-nanus,size,S,,workbook:species_description,high,reviewed,around 13-14 cm
+slb-yungipicus-nanus,colour,brown,,workbook:species_description,high,reviewed,brown crown; sexes alike but for a tiny red nape patch in males
+slb-yungipicus-nanus,colour,black,,workbook:species_description,high,reviewed,black-and-white barred back and wings
+slb-yungipicus-nanus,colour,white,,workbook:species_description,high,reviewed,pale underparts
+slb-yungipicus-nanus,behaviour,tree_bush,,workbook:field_spotting_tips,high,reviewed,thin branches
+slb-yungipicus-nanus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-yungipicus-nanus,commonness,dry_lowland:uncommon,,expert:ornithologist,medium,reviewed,
+slb-yungipicus-nanus,commonness,intermediate:uncommon,,expert:ornithologist,medium,reviewed,
+slb-yungipicus-nanus,commonness,wet_lowland:scarce,,expert:ornithologist,low,reviewed,
+slb-yungipicus-nanus,commonness,arid_coast_north:uncommon,,expert:ornithologist,low,reviewed,
+slb-leiopicus-mahrattensis,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry lowlands; Yala; Udawalawe
+slb-leiopicus-mahrattensis,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: north-western coast; Hambantota district
+slb-leiopicus-mahrattensis,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: locally reaches foothills
+slb-leiopicus-mahrattensis,habitat,forest,,workbook:species_description,high,reviewed,open dry woodland and thorn forest
+slb-leiopicus-mahrattensis,habitat,open_country,,workbook:species_description,high,reviewed,scrub and scattered trees
+slb-leiopicus-mahrattensis,size,M,,workbook:species_description,high,reviewed,about 17-18 cm
+slb-leiopicus-mahrattensis,colour,black,,workbook:species_description,high,reviewed,black-and-white barred upperparts; red crown patch of males omitted
+slb-leiopicus-mahrattensis,colour,white,,workbook:species_description,high,reviewed,
+slb-leiopicus-mahrattensis,colour,yellow,,workbook:species_description,high,reviewed,yellowish crown and nape
+slb-leiopicus-mahrattensis,behaviour,tree_bush,,workbook:field_spotting_tips,high,reviewed,lower trunks and branches
+slb-leiopicus-mahrattensis,month,all,,workbook:seasonality_months_seen,high,reviewed,resident throughout the year
+slb-leiopicus-mahrattensis,commonness,dry_lowland:uncommon,,expert:ornithologist,medium,reviewed,
+slb-leiopicus-mahrattensis,commonness,arid_coast_north:uncommon,,expert:ornithologist,medium,reviewed,
+slb-leiopicus-mahrattensis,commonness,intermediate:scarce,,expert:ornithologist,low,reviewed,
+slb-micropternus-brachyurus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wooded wet-zone low country; Ingiriya
+slb-micropternus-brachyurus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: intermediate-zone areas
+slb-micropternus-brachyurus,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: Haldummulla; Kitulgala
+slb-micropternus-brachyurus,habitat,forest,,workbook:species_description,high,reviewed,forest plantations and wooded lowlands
+slb-micropternus-brachyurus,size,L,,workbook:species_description,high,reviewed,about 25-27 cm
+slb-micropternus-brachyurus,colour,rufous,,workbook:species_description,high,reviewed,uniformly rich rufous-brown; sexes differ only in moustache
+slb-micropternus-brachyurus,colour,black,,expert:ornithologist,medium,reviewed,fine dark barring on back and wings; wb says barred appearance
+slb-micropternus-brachyurus,behaviour,tree_bush,,workbook:field_spotting_tips,high,reviewed,lower tree trunks and decaying logs
+slb-micropternus-brachyurus,behaviour,ground,,workbook:field_spotting_tips,medium,reviewed,may descend to the ground
+slb-micropternus-brachyurus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-micropternus-brachyurus,commonness,wet_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: uncommon and local
+slb-micropternus-brachyurus,commonness,intermediate:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-micropternus-brachyurus,commonness,wet_midhill:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-picus-chlorolophus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wet-zone forests; Sinharaja
+slb-picus-chlorolophus,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: mid-hills; Kitulgala
+slb-picus-chlorolophus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: adjoining intermediate forests
+slb-picus-chlorolophus,zone,montane,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: occasionally higher; Horton Plains
+slb-picus-chlorolophus,habitat,forest,,workbook:species_description,high,reviewed,moist forest and forest edges
+slb-picus-chlorolophus,size,L,,workbook:species_description,high,reviewed,about 26-29 cm
+slb-picus-chlorolophus,colour,green,male,workbook:species_description,high,reviewed,green upperparts
+slb-picus-chlorolophus,colour,yellow,male,workbook:species_description,high,reviewed,yellowish crown and nape
+slb-picus-chlorolophus,colour,red,male,workbook:male_female_identification,high,reviewed,red moustachial stripe
+slb-picus-chlorolophus,colour,green,female,workbook:species_description,high,reviewed,
+slb-picus-chlorolophus,colour,yellow,female,workbook:species_description,high,reviewed,
+slb-picus-chlorolophus,colour,black,female,workbook:male_female_identification,medium,reviewed,black moustachial stripe
+slb-picus-chlorolophus,behaviour,tree_bush,,workbook:species_description,high,reviewed,trunks and branches; joins mixed flocks
+slb-picus-chlorolophus,behaviour,ground,,workbook:field_spotting_tips,low,reviewed,sometimes drops to logs or the ground
+slb-picus-chlorolophus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-picus-chlorolophus,commonness,wet_lowland:uncommon,,expert:ornithologist,medium,reviewed,
+slb-picus-chlorolophus,commonness,wet_midhill:uncommon,,expert:ornithologist,medium,reviewed,
+slb-picus-chlorolophus,commonness,intermediate:uncommon,,expert:ornithologist,low,reviewed,
+slb-picus-chlorolophus,commonness,montane:scarce,,expert:ornithologist,low,reviewed,
+slb-dinopium-benghalense,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: Jaffna Peninsula
+slb-dinopium-benghalense,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: northern dry-zone areas
+slb-dinopium-benghalense,habitat,forest,,expert:ornithologist,medium,reviewed,trunks in woodland; wb names no habitat
+slb-dinopium-benghalense,habitat,town_garden,,expert:ornithologist,medium,reviewed,gardens and palmyra groves in the north
+slb-dinopium-benghalense,size,L,,workbook:species_description,high,reviewed,about 28-30 cm spans L/XL
+slb-dinopium-benghalense,size,XL,,workbook:species_description,high,reviewed,
+slb-dinopium-benghalense,colour,yellow,male,workbook:species_description,high,reviewed,golden-yellow mantle and wing coverts
+slb-dinopium-benghalense,colour,black,male,workbook:species_description,high,reviewed,black rump
+slb-dinopium-benghalense,colour,red,male,workbook:male_female_identification,high,reviewed,red crown and crest
+slb-dinopium-benghalense,colour,yellow,female,workbook:species_description,high,reviewed,
+slb-dinopium-benghalense,colour,black,female,workbook:male_female_identification,high,reviewed,black crown with white spots
+slb-dinopium-benghalense,colour,white,female,workbook:species_description,medium,reviewed,white crown spots and pale barred underparts
+slb-dinopium-benghalense,behaviour,tree_bush,,workbook:species_description,high,reviewed,feeds on trunks and branches
+slb-dinopium-benghalense,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-dinopium-benghalense,commonness,arid_coast_north:common,,expert:ornithologist,medium,reviewed,
+slb-dinopium-benghalense,commonness,dry_lowland:uncommon,,expert:ornithologist,low,reviewed,hybrid zone further south
+slb-dinopium-psarodes,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: south-western Sri Lanka; Sinharaja
+slb-dinopium-psarodes,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: Kitulgala
+slb-dinopium-psarodes,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: southern and intermediate-zone wooded areas
+slb-dinopium-psarodes,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: the south; Udawalawe
+slb-dinopium-psarodes,habitat,forest,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wooded areas
+slb-dinopium-psarodes,habitat,town_garden,,expert:ornithologist,medium,reviewed,wooded gardens and coconut groves
+slb-dinopium-psarodes,size,L,,workbook:species_description,high,reviewed,about 28-30 cm spans L/XL
+slb-dinopium-psarodes,size,XL,,workbook:species_description,high,reviewed,
+slb-dinopium-psarodes,colour,red,,workbook:species_description,high,reviewed,crimson-red back; sexes alike apart from crown
+slb-dinopium-psarodes,colour,black,,workbook:species_description,high,reviewed,black rump and black-and-white underparts
+slb-dinopium-psarodes,colour,white,,workbook:species_description,high,reviewed,yellow NOT used: wb crown colour conflicts with male_female_identification; doubt logged
+slb-dinopium-psarodes,behaviour,tree_bush,,workbook:species_description,high,reviewed,gleans trunks and branches
+slb-dinopium-psarodes,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-dinopium-psarodes,commonness,wet_lowland:common,,expert:ornithologist,medium,reviewed,
+slb-dinopium-psarodes,commonness,wet_midhill:common,,expert:ornithologist,medium,reviewed,
+slb-dinopium-psarodes,commonness,intermediate:common,,expert:ornithologist,medium,reviewed,
+slb-dinopium-psarodes,commonness,dry_lowland:common,,expert:ornithologist,medium,reviewed,
+slb-chrysocolaptes-festivus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry zone; Anuradhapura; Wilpattu; Yala
+slb-chrysocolaptes-festivus,zone,arid_coast_north,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: arid lowlands; Bundala
+slb-chrysocolaptes-festivus,habitat,forest,,workbook:species_description,high,reviewed,dry scrub open woodland and thorn forest
+slb-chrysocolaptes-festivus,habitat,open_country,,workbook:species_description,medium,reviewed,scattered trees
+slb-chrysocolaptes-festivus,size,L,,workbook:species_description,high,reviewed,around 29-31 cm spans L/XL
+slb-chrysocolaptes-festivus,size,XL,,workbook:species_description,high,reviewed,
+slb-chrysocolaptes-festivus,colour,black,male,workbook:species_description,high,reviewed,black-and-white patterned body
+slb-chrysocolaptes-festivus,colour,white,male,workbook:species_description,high,reviewed,white nape and pale underparts
+slb-chrysocolaptes-festivus,colour,red,male,workbook:male_female_identification,high,reviewed,red crown; golden wings omitted
+slb-chrysocolaptes-festivus,colour,black,female,workbook:species_description,high,reviewed,
+slb-chrysocolaptes-festivus,colour,white,female,workbook:species_description,high,reviewed,
+slb-chrysocolaptes-festivus,colour,yellow,female,expert:ornithologist,medium,reviewed,golden-yellow wings in both sexes; not stated in wb
+slb-chrysocolaptes-festivus,behaviour,tree_bush,,workbook:species_description,high,reviewed,trunks and branches
+slb-chrysocolaptes-festivus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-chrysocolaptes-festivus,commonness,dry_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: uncommon and local
+slb-chrysocolaptes-festivus,commonness,arid_coast_north:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-picus-xanthopygaeus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: Wilpattu; Anuradhapura
+slb-picus-xanthopygaeus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry and intermediate zones
+slb-picus-xanthopygaeus,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: Kandy district
+slb-picus-xanthopygaeus,habitat,forest,,workbook:species_description,high,reviewed,open woodland and forest edges
+slb-picus-xanthopygaeus,size,M,,workbook:species_description,low,reviewed,wb about 20-22 cm spans M/L; doubt logged
+slb-picus-xanthopygaeus,size,L,,workbook:species_description,low,reviewed,
+slb-picus-xanthopygaeus,size,XL,,ext:oiseaux.net/streak-throated.woodpecker,medium,reviewed,Size: 30 cm per https://oiseaux.net/birds/streak-throated.woodpecker.html
+slb-picus-xanthopygaeus,colour,green,male,workbook:species_description,high,reviewed,green upperparts
+slb-picus-xanthopygaeus,colour,white,male,workbook:species_description,high,reviewed,pale heavily streaked underparts
+slb-picus-xanthopygaeus,colour,red,male,workbook:male_female_identification,high,reviewed,red moustachial stripe
+slb-picus-xanthopygaeus,colour,green,female,workbook:species_description,high,reviewed,
+slb-picus-xanthopygaeus,colour,white,female,workbook:species_description,high,reviewed,
+slb-picus-xanthopygaeus,colour,black,female,workbook:male_female_identification,medium,reviewed,black moustachial stripe
+slb-picus-xanthopygaeus,behaviour,tree_bush,,workbook:species_description,high,reviewed,trunks branches and fallen wood
+slb-picus-xanthopygaeus,behaviour,ground,,workbook:species_description,low,reviewed,may descend to the ground
+slb-picus-xanthopygaeus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-picus-xanthopygaeus,commonness,dry_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: resident but local
+slb-picus-xanthopygaeus,commonness,intermediate:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-picus-xanthopygaeus,commonness,wet_midhill:scarce,,expert:ornithologist,low,reviewed,
+slb-loriculus-beryllinus,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: most plentiful in the south-west wet zone
+slb-loriculus-beryllinus,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: foothills
+slb-loriculus-beryllinus,zone,montane,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: lowlands to about 1600 m
+slb-loriculus-beryllinus,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: across Sri Lanka
+slb-loriculus-beryllinus,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: sparse in parts of the dry zone
+slb-loriculus-beryllinus,habitat,forest,,workbook:species_description,high,reviewed,forest and woodland
+slb-loriculus-beryllinus,habitat,town_garden,,workbook:species_description,high,reviewed,gardens and coconut groves
+slb-loriculus-beryllinus,size,S,,workbook:species_description,high,reviewed,about 13 cm
+slb-loriculus-beryllinus,colour,green,male,workbook:species_description,high,reviewed,predominantly green
+slb-loriculus-beryllinus,colour,red,male,workbook:species_description,high,reviewed,red crown and rump
+slb-loriculus-beryllinus,colour,blue,male,workbook:male_female_identification,high,reviewed,blue chin patch
+slb-loriculus-beryllinus,colour,green,female,workbook:species_description,high,reviewed,
+slb-loriculus-beryllinus,colour,red,female,workbook:species_description,high,reviewed,duller; little or no blue
+slb-loriculus-beryllinus,colour,green,juvenile,workbook:juvenile_immature_plumage,high,reviewed,mostly green; red develops with age
+slb-loriculus-beryllinus,behaviour,tree_bush,,workbook:species_description,high,reviewed,arboreal
+slb-loriculus-beryllinus,behaviour,aerial,,workbook:field_spotting_tips,medium,reviewed,scarlet rump flashes in flight
+slb-loriculus-beryllinus,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-loriculus-beryllinus,commonness,wet_lowland:common,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: most plentiful in the south-west
+slb-loriculus-beryllinus,commonness,wet_midhill:common,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-loriculus-beryllinus,commonness,montane:uncommon,,expert:ornithologist,low,reviewed,
+slb-loriculus-beryllinus,commonness,intermediate:uncommon,,expert:ornithologist,medium,reviewed,
+slb-loriculus-beryllinus,commonness,dry_lowland:scarce,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: sparse
+slb-psittacula-eupatria,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry-zone woodland
+slb-psittacula-eupatria,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: western lowlands
+slb-psittacula-eupatria,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: one mid-hill locality
+slb-psittacula-eupatria,habitat,forest,,workbook:species_description,high,reviewed,wooded country and dry-zone forest
+slb-psittacula-eupatria,habitat,town_garden,,workbook:species_description,high,reviewed,large trees in towns and gardens
+slb-psittacula-eupatria,size,XXL,,workbook:species_description,high,reviewed,about 50-58 cm including tail
+slb-psittacula-eupatria,colour,green,male,workbook:species_description,high,reviewed,
+slb-psittacula-eupatria,colour,red,male,workbook:species_description,high,reviewed,large red bill
+slb-psittacula-eupatria,colour,black,male,workbook:male_female_identification,medium,reviewed,black-and-pink neck ring; maroon shoulder omitted
+slb-psittacula-eupatria,colour,green,female,workbook:species_description,high,reviewed,
+slb-psittacula-eupatria,colour,red,female,workbook:species_description,high,reviewed,
+slb-psittacula-eupatria,colour,rufous,female,workbook:male_female_identification,medium,reviewed,maroon shoulder patch
+slb-psittacula-eupatria,behaviour,tree_bush,,workbook:field_spotting_tips,medium,reviewed,feeding and roosting trees
+slb-psittacula-eupatria,behaviour,aerial,,expert:ornithologist,medium,reviewed,
+slb-psittacula-eupatria,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-psittacula-eupatria,commonness,dry_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: resident but local
+slb-psittacula-eupatria,commonness,wet_lowland:scarce,,expert:ornithologist,low,reviewed,
+slb-psittacula-eupatria,commonness,wet_midhill:scarce,,expert:ornithologist,low,reviewed,
+slb-psittacula-calthrapae,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: commonest in wet-zone forest
+slb-psittacula-calthrapae,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: wooded foothills
+slb-psittacula-calthrapae,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: locally in dry-zone forest patches
+slb-psittacula-calthrapae,zone,intermediate,,expert:ornithologist,low,reviewed,
+slb-psittacula-calthrapae,zone,montane,,workbook:sri_lanka_distribution_and_hotspots,low,reviewed,wb: wooded areas up to about 1700 m
+slb-psittacula-calthrapae,habitat,forest,,workbook:species_description,high,reviewed,forest canopy and wooded landscapes
+slb-psittacula-calthrapae,size,L,,workbook:species_description,high,reviewed,about 29-31 cm spans L/XL
+slb-psittacula-calthrapae,size,XL,,workbook:species_description,high,reviewed,
+slb-psittacula-calthrapae,colour,green,adult,workbook:species_description,high,reviewed,
+slb-psittacula-calthrapae,colour,grey,adult,workbook:species_description,high,reviewed,lavender-grey head and mantle
+slb-psittacula-calthrapae,colour,blue,adult,workbook:species_description,high,reviewed,cobalt-blue tail; bill red in male and black in female
+slb-psittacula-calthrapae,colour,green,juvenile,workbook:juvenile_immature_plumage,high,reviewed,green overall with darker head
+slb-psittacula-calthrapae,colour,red,juvenile,workbook:juvenile_immature_plumage,medium,reviewed,orange-red bill
+slb-psittacula-calthrapae,behaviour,tree_bush,,workbook:species_description,high,reviewed,canopy
+slb-psittacula-calthrapae,behaviour,aerial,,expert:ornithologist,medium,reviewed,pairs and small flocks fly over
+slb-psittacula-calthrapae,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-psittacula-calthrapae,commonness,wet_lowland:common,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: commonest in wet-zone forest
+slb-psittacula-calthrapae,commonness,wet_midhill:common,,expert:ornithologist,medium,reviewed,
+slb-psittacula-calthrapae,commonness,dry_lowland:scarce,,expert:ornithologist,low,reviewed,
+slb-psittacula-calthrapae,commonness,intermediate:scarce,,expert:ornithologist,low,reviewed,
+slb-psittacula-calthrapae,commonness,montane:scarce,,expert:ornithologist,low,reviewed,
+slb-psittacula-cyanocephala,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: chiefly foothills and mid-hills
+slb-psittacula-cyanocephala,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: intermediate zone
+slb-psittacula-cyanocephala,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: wooded low-country
+slb-psittacula-cyanocephala,habitat,forest,,workbook:species_description,high,reviewed,wooded country and forest edges
+slb-psittacula-cyanocephala,habitat,town_garden,,workbook:species_description,medium,reviewed,plantations and gardens
+slb-psittacula-cyanocephala,size,XL,,workbook:species_description,high,reviewed,about 33 cm including tail
+slb-psittacula-cyanocephala,colour,green,male,workbook:species_description,high,reviewed,green body
+slb-psittacula-cyanocephala,colour,purple,male,workbook:species_description,medium,reviewed,plum-red head; users may say red or pink
+slb-psittacula-cyanocephala,colour,black,male,workbook:male_female_identification,high,reviewed,black chin and throat
+slb-psittacula-cyanocephala,colour,green,female,workbook:species_description,high,reviewed,juveniles look like females
+slb-psittacula-cyanocephala,colour,grey,female,workbook:species_description,high,reviewed,greyish-purple head; pale collar
+slb-psittacula-cyanocephala,behaviour,tree_bush,,workbook:field_spotting_tips,medium,reviewed,fruiting trees
+slb-psittacula-cyanocephala,behaviour,aerial,,expert:ornithologist,medium,reviewed,
+slb-psittacula-cyanocephala,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-psittacula-cyanocephala,commonness,wet_midhill:uncommon,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: uncommon breeding resident
+slb-psittacula-cyanocephala,commonness,intermediate:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-psittacula-cyanocephala,commonness,wet_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-chloropsis-aurifrons,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry-zone forest
+slb-chloropsis-aurifrons,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: intermediate-zone forest
+slb-chloropsis-aurifrons,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: wooded lowlands
+slb-chloropsis-aurifrons,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: foothills
+slb-chloropsis-aurifrons,habitat,forest,,workbook:species_description,high,reviewed,
+slb-chloropsis-aurifrons,habitat,town_garden,,workbook:species_description,medium,reviewed,wooded gardens and plantations
+slb-chloropsis-aurifrons,size,M,,workbook:species_description,high,reviewed,about 17-19 cm
+slb-chloropsis-aurifrons,colour,green,male,workbook:species_description,high,reviewed,
+slb-chloropsis-aurifrons,colour,black,male,workbook:male_female_identification,high,reviewed,black face and throat mask
+slb-chloropsis-aurifrons,colour,orange,male,workbook:male_female_identification,high,reviewed,golden-orange forehead; users may say yellow; blue moustache omitted
+slb-chloropsis-aurifrons,colour,green,female,workbook:male_female_identification,high,reviewed,greener face and throat
+slb-chloropsis-aurifrons,colour,black,female,workbook:male_female_identification,medium,reviewed,less extensive black
+slb-chloropsis-aurifrons,colour,orange,female,workbook:male_female_identification,medium,reviewed,less bright forehead
+slb-chloropsis-aurifrons,behaviour,tree_bush,,workbook:field_spotting_tips,high,reviewed,canopy and flowering trees
+slb-chloropsis-aurifrons,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-chloropsis-aurifrons,commonness,dry_lowland:common,,expert:ornithologist,medium,reviewed,
+slb-chloropsis-aurifrons,commonness,intermediate:common,,expert:ornithologist,medium,reviewed,
+slb-chloropsis-aurifrons,commonness,wet_lowland:uncommon,,expert:ornithologist,low,reviewed,
+slb-chloropsis-aurifrons,commonness,wet_midhill:uncommon,,expert:ornithologist,low,reviewed,
+slb-chloropsis-jerdoni,zone,dry_lowland,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: dry woodland
+slb-chloropsis-jerdoni,zone,intermediate,,workbook:sri_lanka_distribution_and_hotspots,high,reviewed,wb: intermediate woodland
+slb-chloropsis-jerdoni,zone,wet_lowland,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: wooded lowlands
+slb-chloropsis-jerdoni,zone,wet_midhill,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: foothills
+slb-chloropsis-jerdoni,habitat,forest,,workbook:species_description,high,reviewed,woodland and forest edges
+slb-chloropsis-jerdoni,habitat,town_garden,,workbook:species_description,medium,reviewed,plantations and gardens
+slb-chloropsis-jerdoni,size,M,,workbook:species_description,high,reviewed,about 17-18 cm
+slb-chloropsis-jerdoni,colour,green,male,workbook:species_description,high,reviewed,
+slb-chloropsis-jerdoni,colour,black,male,workbook:male_female_identification,high,reviewed,black face and throat
+slb-chloropsis-jerdoni,colour,blue,male,workbook:male_female_identification,high,reviewed,blue moustachial stripe; wb yellow-orange forehead not used (doubt logged)
+slb-chloropsis-jerdoni,colour,green,female,workbook:male_female_identification,high,reviewed,greener face and throat
+slb-chloropsis-jerdoni,colour,blue,female,expert:ornithologist,medium,reviewed,turquoise moustache and throat; wb says duller facial colours
+slb-chloropsis-jerdoni,behaviour,tree_bush,,workbook:species_description,high,reviewed,often high in the canopy
+slb-chloropsis-jerdoni,month,all,,workbook:seasonality_months_seen,high,reviewed,resident year-round
+slb-chloropsis-jerdoni,commonness,dry_lowland:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,wb: local rather than abundant
+slb-chloropsis-jerdoni,commonness,intermediate:uncommon,,workbook:sri_lanka_distribution_and_hotspots,medium,reviewed,
+slb-chloropsis-jerdoni,commonness,wet_lowland:uncommon,,expert:ornithologist,low,reviewed,
+slb-chloropsis-jerdoni,commonness,wet_midhill:uncommon,,expert:ornithologist,low,reviewed,
